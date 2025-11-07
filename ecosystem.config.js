@@ -1,8 +1,8 @@
 module.exports = {
   apps: [
     {
-      name: "ll",
-      script: "src/index.ts",
+      name: "puppeteer-screener",
+      script: "dist/index.js",
       instances: 1,
       interpreter: "/Users/v1noid/.bun/bin/bun",
     },

@@ -2,6 +2,7 @@ import { Elysia, t } from "elysia";
 import { chromium } from "playwright-extra";
 import StealthPlugin from "puppeteer-extra-plugin-stealth";
 import cors from "@elysiajs/cors";
+import { staticPlugin } from "@elysiajs/static";
 import { WebSocketServer } from "ws";
 import path from "path";
 import z from "zod";
@@ -28,89 +29,91 @@ let currentPage = page;
 page.setViewportSize({ width: 1280, height: 720 });
 
 await page.goto("https://chatgpt.com");
-const app = new Elysia().use(cors({}));
+const app = new Elysia()
+  .use(cors({ origin: true }))
+  .get("/ss", () => Bun.file("screenshot.png"))
+  .get("/pages", () => {
+    return browser.pages().map((page) => {
+      return {
+        url: page.url(),
+      };
+    });
+  })
+  .post(
+    "/switch-page",
+    async ({ body }) => {
+      const { url } = body as { url: string };
+      const pages = browser.pages();
+      currentPage = pages.find((page) => page.url() === url);
+      return {};
+    },
+    {
+      body: t.Object({
+        url: t.String(),
+      }),
+    }
+  )
+  .post(
+    "/mouse",
+    async ({ body }) => {
+      const { x, y } = body as { x: number; y: number };
 
-app.get("/", () => Bun.file("screenshot.png"));
-app.get("/pages", () => {
-  return browser.pages().map((page) => {
-    return {
-      url: page.url(),
-    };
-  });
-});
+      await currentPage.mouse.click(x, y);
 
-app.post(
-  "/switch-page",
-  async ({ body }) => {
-    const { url } = body as { url: string };
-    const pages = browser.pages();
-    currentPage = pages.find((page) => page.url() === url);
-    return {};
-  },
-  {
-    body: t.Object({
-      url: t.String(),
-    }),
-  }
-);
-app.post(
-  "/",
-  async ({ body }) => {
-    const { x, y } = body as { x: number; y: number };
+      return {};
+    },
+    {
+      body: t.Object({
+        x: t.Number(),
+        y: t.Number(),
+      }),
+    }
+  )
+  .post(
+    "/openai",
+    async ({ body }) => {
+      await page.waitForTimeout(30);
+      const area = await page.$("#prompt-textarea > p");
 
-    await currentPage.mouse.click(x, y);
+      await area?.type((body as { text: string }).text);
+      await page.locator("#composer-submit-button").click();
+      const response = await page.waitForResponse((response) =>
+        response.url().endsWith("/conversation")
+      );
+      const res = await response.text();
+      const data: string = JSON.parse(JSON.stringify(res));
+      let str = "";
+      data
+        .split("\n")
+        .filter((line) => line.trim() !== "")
+        .forEach((line) => {
+          if (!line.startsWith("data:")) return;
+          if (!line.includes("data: {")) return;
+          if (!line.includes(`"p": "/message/content`)) return;
+          line = line.replace("data: ", "");
+          let parsedLine = JSON.parse(line);
+          str += parsedLine.v[2].v;
+        });
 
-    return {};
-  },
-  {
-    body: t.Object({
-      x: t.Number(),
-      y: t.Number(),
-    }),
-  }
-);
-
-app.post(
-  "/openai",
-  async ({ body }) => {
-    await page.waitForTimeout(30);
-    const area = await page.$("#prompt-textarea > p");
-    console.log("after area");
-    await area?.type((body as { text: string }).text);
-    console.log("after type");
-    await page.locator("#composer-submit-button").click();
-    console.log("after click");
-    const response = await page.waitForResponse((response) =>
-      response.url().endsWith("/conversation")
-    );
-    const res = await response.text();
-    console.log(res);
-    const data: string = JSON.parse(JSON.stringify(res));
-    let str = "";
-    data
-      .split("\n")
-      .filter((line) => line.trim() !== "")
-      .forEach((line) => {
-        if (!line.startsWith("data:")) return;
-        if (!line.includes("data: {")) return;
-        if (!line.includes(`"p": "/message/content`)) return;
-        line = line.replace("data: ", "");
-        let parsedLine = JSON.parse(line);
-        str += parsedLine.v[2].v;
-      });
-
-    console.log(str);
-    console.log("after message");
-    return { text: str };
-  },
-  {
-    body: z.object({
-      text: z.string(),
-    }),
-  }
-);
-
-app.listen(4001);
+      return { text: str };
+    },
+    {
+      body: z.object({
+        text: z.string(),
+      }),
+    }
+  )
+  .use(
+    staticPlugin({
+      assets: path.join(process.cwd(), "dist/client/assets"),
+      prefix: "/assets",
+    })
+  )
+  .get("/", ({ set }) => {
+    set.headers["Content-Type"] = "text/html";
+    return Bun.file("dist/client/index.html");
+  })
+  .listen(4001);
 
 console.log(`🦊 Elysia is running on ${app.server?.url}`);
 
@@ -131,7 +134,6 @@ wss.on("connection", (ws) => {
 
       if (message.type === "keydown") {
         const { key, code } = message;
-        console.log("Received key:", key, "Code:", code);
 
         // Handle special keys
         if (key === "Enter") {

@@ -1,11 +1,7 @@
 {
   "compilerOptions": {
-    "target": "ES2021",
-    // "jsxImportSource": "react",
-    "module": "ES2022",
-    "jsx": "react",
-    "jsxFactory": "React.createElement",
-    "jsxFragmentFactory": "React.Fragment",
+    "target": "ESNext",
+    "module": "ESNext",
     "moduleResolution": "node",
     "types": ["bun-types"],
     "esModuleInterop": true,

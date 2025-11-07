@@ -8,11 +8,14 @@ import {
   For,
 } from "solid-js";
 import { effect } from "solid-js/web";
+import { makeBaseUrl } from "./utils";
 
 const App: Component = () => {
   let ref: HTMLImageElement | undefined;
 
-  let ws = new WebSocket("ws://localhost:4002");
+  let ws = new WebSocket(
+    "ws://" + import.meta.env.DEV ? "localhost:4002" : "wsscreener.v1noid.com"
+  );
 
   ws.onopen = () => {
     console.log("Connected to WebSocket server");
@@ -88,13 +91,13 @@ const App: Component = () => {
   return (
     <div class="bg-black h-dvh flex items-center justify-center">
       <img
-        src="http://localhost:4001"
+        src={makeBaseUrl("/ss")}
         alt="screenshot"
         ref={ref}
         onClick={(e) => {
           const rect = ref!.getBoundingClientRect();
           console.log(rect);
-          axios.post("http://localhost:4001", {
+          axios.post(makeBaseUrl("/mouse"), {
             x: e.clientX - rect.left,
             y: e.clientY - rect.top,
           });
@@ -109,7 +112,7 @@ const App: Component = () => {
           value={selectedPage()}
           onChange={(e) => {
             setSelectedPage(e.target.value);
-            axios.post("http://localhost:4001/switch-page", {
+            axios.post(makeBaseUrl("/switch-page"), {
               url: e.target.value,
             });
           }}
@@ -121,7 +124,7 @@ const App: Component = () => {
                 class="text-white mx-2 cursor-pointer"
                 onclick={() => {
                   setSelectedPage(page);
-                  axios.post("http://localhost:4001/switch-page", {
+                  axios.post(makeBaseUrl("/switch-page"), {
                     url: page,
                   });
                 }}
