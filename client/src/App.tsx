@@ -14,7 +14,9 @@ const App: Component = () => {
   let ref: HTMLImageElement | undefined;
 
   let ws = new WebSocket(
-    "ws://" + import.meta.env.DEV ? "localhost:4002" : "wsscreener.v1noid.com"
+    "ws://" + import.meta.env.MODE === "development"
+      ? "http://localhost:4002"
+      : "https://screener.v1noid.com:4002"
   );
 
   ws.onopen = () => {
