@@ -4,9 +4,9 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "concurrently \"bun run --watch src/index.ts\" \"cd client && bun run dev\"",
-    "build": "bun run build.ts && cd client && bun run build",
+    "start:all": "concurrently \"bun run dev\" \"cd client/dist && bun run serve\"",
     "restart": "pm2 restart puppeteer-screener --update-env",
-    "start": "pm2 start ecosystem.config.js"
+    "start": "pm2 start \"bun run start:all\" --name=puppeteer-screener"
   },
   "dependencies": {
     "@elysiajs/cors": "^1.4.0",

@@ -30,7 +30,7 @@ page.setViewportSize({ width: 1280, height: 720 });
 
 await page.goto("https://chatgpt.com");
 const app = new Elysia()
-  .use(cors({ origin: true }))
+  .use(cors({ origin: true, allowedHeaders: true, credentials: true }))
   .get("/ss", () => Bun.file("screenshot.png"))
   .get("/pages", () => {
     return browser.pages().map((page) => {
@@ -44,7 +44,7 @@ const app = new Elysia()
     async ({ body }) => {
       const { url } = body as { url: string };
       const pages = browser.pages();
-      currentPage = pages.find((page) => page.url() === url);
+      currentPage = pages.find((page) => page.url() === url)!;
       return {};
     },
     {
@@ -102,20 +102,14 @@ const app = new Elysia()
         text: z.string(),
       }),
     }
-  )
-  .use(
-    staticPlugin({
-      assets: path.join(process.cwd(), "dist/client/assets"),
-      prefix: "/assets",
-    })
-  )
-  .get("/", ({ set }) => {
-    set.headers["Content-Type"] = "text/html";
-    return Bun.file("dist/client/index.html");
-  })
-  .listen(4001);
+  );
 
-console.log(`🦊 Elysia is running on ${app.server?.url}`);
+const server = Bun.serve({
+  port: 4001,
+  fetch: app.fetch,
+});
+
+console.log(`🦊 Elysia is running on http://localhost:${server.port}`);
 
 const wss = new WebSocketServer({ port: 4002 });
 
