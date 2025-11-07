@@ -4,7 +4,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "concurrently \"bun run --watch src/index.ts\" \"cd client && bun run dev\"",
-    "start:all": "concurrently \"bun run dev\" \"cd client/dist && bun run serve\"",
+    "start:all": "concurrently \"bun run src/index.ts\" \"cd client/dist && bun run serve\"",
     "restart": "pm2 restart puppeteer-screener --update-env",
     "start": "pm2 start \"bun run start:all\" --name=puppeteer-screener"
   },
