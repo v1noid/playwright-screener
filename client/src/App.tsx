@@ -48,7 +48,7 @@ const App: Component = () => {
       ws.close();
     }
   });
-
+  console.log(import.meta.env);
   window.addEventListener("keydown", (e) => {
     if (ws && ws.readyState === WebSocket.OPEN) {
       // Send key information to server
