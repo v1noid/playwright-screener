@@ -3,7 +3,6 @@ import { chromium } from "playwright-extra";
 import StealthPlugin from "puppeteer-extra-plugin-stealth";
 import cors from "@elysiajs/cors";
 import { staticPlugin } from "@elysiajs/static";
-import { WebSocketServer } from "ws";
 import path from "path";
 import z from "zod";
 
@@ -28,7 +27,7 @@ let currentPage = page;
 
 page.setViewportSize({ width: 1280, height: 720 });
 
-await page.goto("https://chatgpt.com");
+await page.goto("https://chatgpt.com/");
 const app = new Elysia()
   .use(cors({ origin: true, allowedHeaders: true, credentials: true }))
   .get("/ss", () => Bun.file("screenshot.png"))
@@ -53,6 +52,34 @@ const app = new Elysia()
       }),
     }
   )
+  .post("/go-back", async () => {
+    try {
+      await currentPage.goBack();
+      return { success: true };
+    } catch (error) {
+      return { success: false, error: String(error) };
+    }
+  })
+  .post(
+    "/open-page",
+    async ({ body }) => {
+      const { url } = body as { url: string };
+      try {
+        const newPage = await browser.newPage();
+        newPage.setViewportSize({ width: 1280, height: 720 });
+        await newPage.goto(url);
+        currentPage = newPage;
+        return { success: true, url: newPage.url() };
+      } catch (error) {
+        return { success: false, error: String(error) };
+      }
+    },
+    {
+      body: t.Object({
+        url: t.String(),
+      }),
+    }
+  )
   .post(
     "/mouse",
     async ({ body }) => {
@@ -70,8 +97,77 @@ const app = new Elysia()
     }
   )
   .post(
+    "/mousemove",
+    async ({ body }) => {
+      const { x, y } = body as { x: number; y: number };
+      await currentPage.mouse.move(x, y);
+      return {};
+    },
+    {
+      body: t.Object({
+        x: t.Number(),
+        y: t.Number(),
+      }),
+    }
+  )
+  .post(
+    "/scroll",
+    async ({ body }) => {
+      const { deltaX, deltaY } = body as { deltaX: number; deltaY: number };
+      await currentPage.mouse.wheel(deltaX, deltaY);
+      return {};
+    },
+    {
+      body: t.Object({
+        deltaX: t.Number(),
+        deltaY: t.Number(),
+      }),
+    }
+  )
+  .post(
+    "/keydown",
+    async ({ body }) => {
+      const { key, code } = body as { key: string; code: string };
+
+      // Handle special keys
+      if (key === "Enter") {
+        await currentPage.keyboard.press("Enter");
+      } else if (key === "Backspace") {
+        await currentPage.keyboard.press("Backspace");
+      } else if (key === "Tab") {
+        await currentPage.keyboard.press("Tab");
+      } else if (key === "Escape") {
+        await currentPage.keyboard.press("Escape");
+      } else if (key === "ArrowUp") {
+        await currentPage.keyboard.press("ArrowUp");
+      } else if (key === "ArrowDown") {
+        await currentPage.keyboard.press("ArrowDown");
+      } else if (key === "ArrowLeft") {
+        await currentPage.keyboard.press("ArrowLeft");
+      } else if (key === "ArrowRight") {
+        await currentPage.keyboard.press("ArrowRight");
+      } else if (key === "Delete") {
+        await currentPage.keyboard.press("Delete");
+      } else if (key.length === 1) {
+        // For regular characters, use page.type
+        await currentPage.type("body", key);
+      }
+
+      return {};
+    },
+    {
+      body: t.Object({
+        key: t.String(),
+        code: t.String(),
+      }),
+    }
+  )
+  .post(
     "/openai",
     async ({ body }) => {
+      const page = await browser.newPage();
+      await page.setViewportSize({ width: 1280, height: 720 });
+      await page.goto("https://chatgpt.com/");
       await page.waitForTimeout(30);
       const area = await page.$("#prompt-textarea > p");
 
@@ -94,7 +190,7 @@ const app = new Elysia()
           let parsedLine = JSON.parse(line);
           str += parsedLine.v[2].v;
         });
-
+      await page.close();
       return { text: str };
     },
     {
@@ -102,84 +198,15 @@ const app = new Elysia()
         text: z.string(),
       }),
     }
-  );
+  )
+  .listen(4001);
 
-const server = Bun.serve({
-  port: 4001,
-  fetch: app.fetch,
-});
+console.log(`🦊 Elysia is running on http://localhost:${app.server?.port}`);
 
-console.log(`🦊 Elysia is running on http://localhost:${server.port}`);
-
-const wss = new WebSocketServer({ port: 4002 });
-
-wss.on("connection", (ws) => {
-  console.log("Client connected to WebSocket");
-
-  ws.on("message", async (data) => {
-    try {
-      const message = JSON.parse(data.toString());
-
-      if (message.type === "mousemove") {
-        const { x, y } = message;
-        await currentPage.mouse.move(x, y);
-        return;
-      }
-
-      if (message.type === "keydown") {
-        const { key, code } = message;
-
-        // Handle special keys
-        if (key === "Enter") {
-          await currentPage.keyboard.press("Enter");
-        } else if (key === "Backspace") {
-          await currentPage.keyboard.press("Backspace");
-        } else if (key === "Tab") {
-          await currentPage.keyboard.press("Tab");
-        } else if (key === "Escape") {
-          await currentPage.keyboard.press("Escape");
-        } else if (key === "ArrowUp") {
-          await currentPage.keyboard.press("ArrowUp");
-        } else if (key === "ArrowDown") {
-          await currentPage.keyboard.press("ArrowDown");
-        } else if (key === "ArrowLeft") {
-          await currentPage.keyboard.press("ArrowLeft");
-        } else if (key === "ArrowRight") {
-          await currentPage.keyboard.press("ArrowRight");
-        } else if (key === "Delete") {
-          await currentPage.keyboard.press("Delete");
-        } else if (key.length === 1) {
-          // For regular characters, use page.type
-          await currentPage.type("body", key);
-        }
-      }
-    } catch (error) {
-      console.error("Error processing WebSocket message:", error);
-    }
-  });
-
-  ws.on("close", () => {
-    console.log("Client disconnected from WebSocket");
-  });
-});
-
-console.log("WebSocket server running on ws://localhost:4002");
-
-setInterval(() => {
+setInterval(async () => {
   try {
-    currentPage.screenshot({ path: "screenshot.png" });
-
-    wss.clients.forEach((client) => {
-      if (client.readyState === client.OPEN) {
-        client.send(
-          JSON.stringify({
-            type: "screenshot_updated",
-            pages: browser.pages().map((page) => page.url()),
-          })
-        );
-      }
-    });
+    await currentPage.screenshot({ path: "screenshot.png" });
   } catch (error) {
     console.error("Screenshot error:", error);
   }
-}, 200);
+}, 300);
