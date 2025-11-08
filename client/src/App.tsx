@@ -10,10 +10,15 @@ import {
 import { effect } from "solid-js/web";
 import { makeBaseUrl } from "./utils";
 
+interface PageInfo {
+  index: number;
+  url: string;
+}
+
 const App: Component = () => {
   let ref: HTMLImageElement | undefined;
-  const [pages, setPages] = createSignal<string[]>([]);
-  const [selectedPage, setSelectedPage] = createSignal<string>("");
+  const [pages, setPages] = createSignal<PageInfo[]>([]);
+  const [selectedPageIndex, setSelectedPageIndex] = createSignal<number>(0);
   const [newPageUrl, setNewPageUrl] = createSignal<string>("");
 
   // Poll for pages and update screenshot every 300ms
@@ -23,8 +28,15 @@ const App: Component = () => {
     try {
       // Fetch pages
       const pagesRes = await axios.get(makeBaseUrl("/pages"));
-      const pageUrls = pagesRes.data.map((p: { url: string }) => p.url);
-      setPages(pageUrls);
+      const pageInfos = pagesRes.data as PageInfo[];
+      if (
+        !pages().length ||
+        pageInfos.some((page, i, arr) => page.url !== pages()?.[i]?.url)
+      ) {
+        console.log("first");
+        console.log(pageInfos, pages());
+        setPages(pageInfos);
+      }
 
       // Update screenshot by refreshing the image
       if (ref) {
@@ -162,9 +174,14 @@ const App: Component = () => {
                   ? url
                   : `https://${url}`;
 
-              await axios.post(makeBaseUrl("/open-page"), {
+              const response = await axios.post(makeBaseUrl("/open-page"), {
                 url: fullUrl,
               });
+
+              // Update selected index to the newly opened page
+              if (response.data.success && response.data.index !== undefined) {
+                setSelectedPageIndex(response.data.index);
+              }
 
               // Clear input and refresh screenshot
               setNewPageUrl("");
@@ -197,27 +214,20 @@ const App: Component = () => {
           name="page"
           id="page"
           class="text-white mx-2 cursor-pointer"
-          value={selectedPage()}
-          onChange={(e) => {
-            setSelectedPage(e.target.value);
+          value={selectedPageIndex()}
+          onchange={(e) => {
+            console.log(e);
+            const index = parseInt(e.target.value);
+            setSelectedPageIndex(index);
             axios.post(makeBaseUrl("/switch-page"), {
-              url: e.target.value,
+              index: index,
             });
           }}
         >
           <For each={pages()}>
             {(page) => (
-              <option
-                value={page}
-                class="text-white mx-2 cursor-pointer"
-                onclick={() => {
-                  setSelectedPage(page);
-                  axios.post(makeBaseUrl("/switch-page"), {
-                    url: page,
-                  });
-                }}
-              >
-                {page}
+              <option value={page.index} class="text-white mx-2 cursor-pointer">
+                [{page.index}] {page.url}
               </option>
             )}
           </For>
