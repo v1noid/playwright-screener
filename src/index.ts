@@ -24,6 +24,7 @@ const browser = await chromium.launchPersistentContext(
 
 const page = await browser.newPage();
 let currentPage = page;
+let currentPageIndex = 0;
 
 page.setViewportSize({ width: 1280, height: 720 });
 
@@ -32,8 +33,10 @@ const app = new Elysia()
   .use(cors({ origin: true, allowedHeaders: true, credentials: true }))
   .get("/ss", () => Bun.file("screenshot.png"))
   .get("/pages", () => {
-    return browser.pages().map((page) => {
+    const pages = browser.pages();
+    return pages.map((page, index) => {
       return {
+        index,
         url: page.url(),
       };
     });
@@ -41,14 +44,17 @@ const app = new Elysia()
   .post(
     "/switch-page",
     async ({ body }) => {
-      const { url } = body as { url: string };
+      const { index } = body as { index: number };
       const pages = browser.pages();
-      currentPage = pages.find((page) => page.url() === url)!;
+      if (index >= 0 && index < pages.length) {
+        currentPage = pages[index];
+        currentPageIndex = index;
+      }
       return {};
     },
     {
       body: t.Object({
-        url: t.String(),
+        index: t.Number(),
       }),
     }
   )
@@ -68,8 +74,10 @@ const app = new Elysia()
         const newPage = await browser.newPage();
         newPage.setViewportSize({ width: 1280, height: 720 });
         await newPage.goto(url);
+        const pages = browser.pages();
         currentPage = newPage;
-        return { success: true, url: newPage.url() };
+        currentPageIndex = pages.length - 1;
+        return { success: true, index: currentPageIndex, url: newPage.url() };
       } catch (error) {
         return { success: false, error: String(error) };
       }
@@ -166,16 +174,23 @@ const app = new Elysia()
     "/openai",
     async ({ body }) => {
       const page = await browser.newPage();
+      console.log("Opening new page");
       await page.setViewportSize({ width: 1280, height: 720 });
       await page.goto("https://chatgpt.com/");
-      await page.waitForTimeout(30);
-      const area = await page.$("#prompt-textarea > p");
+      console.log("Page opened");
 
-      await area?.type((body as { text: string }).text);
+      await page.locator("#prompt-textarea > p").waitFor({ state: "visible" });
+      console.log("Area found");
+      await page
+        .locator("#prompt-textarea > p")
+        .pressSequentially((body as { text: string }).text);
+
       await page.locator("#composer-submit-button").click();
+      console.log("Clicked");
       const response = await page.waitForResponse((response) =>
         response.url().endsWith("/conversation")
       );
+      console.log("Response received");
       const res = await response.text();
       const data: string = JSON.parse(JSON.stringify(res));
       let str = "";
