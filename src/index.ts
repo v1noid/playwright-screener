@@ -3,6 +3,7 @@ import { chromium } from "playwright-extra";
 import StealthPlugin from "puppeteer-extra-plugin-stealth";
 import cors from "@elysiajs/cors";
 import { staticPlugin } from "@elysiajs/static";
+import { rateLimit } from "elysia-rate-limit";
 import path from "path";
 import z from "zod";
 
@@ -169,6 +170,12 @@ const app = new Elysia()
         code: t.String(),
       }),
     }
+  )
+  .use(
+    rateLimit({
+      duration: 60000, // 1 minute
+      max: 20, // 20 requests per minute
+    })
   )
   .post(
     "/openai",
