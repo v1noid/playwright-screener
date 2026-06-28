@@ -6,9 +6,9 @@ import { staticPlugin } from "@elysiajs/static";
 import { rateLimit } from "elysia-rate-limit";
 import path from "path";
 import z from "zod";
-import fs from "fs";
+
 chromium.use(StealthPlugin());
-let qstCount = fs.readdirSync(path.join(process.cwd(), "qst")).length;
+console.log("first");
 const browser = await chromium.launchPersistentContext(
   path.join(process.cwd(), "browser-data"),
   {
@@ -23,7 +23,7 @@ const browser = await chromium.launchPersistentContext(
     ignoreDefaultArgs: ["--enable-automation"],
   },
 );
-
+console.log("first2");
 const page = await browser.newPage();
 let currentPage = page;
 let currentPageIndex = 0;
