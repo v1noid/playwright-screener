@@ -6,8 +6,9 @@ import { staticPlugin } from "@elysiajs/static";
 import { rateLimit } from "elysia-rate-limit";
 import path from "path";
 import z from "zod";
-
+import fs from "fs";
 chromium.use(StealthPlugin());
+let qstCount = fs.readdirSync(path.join(process.cwd(), "qst")).length;
 const browser = await chromium.launchPersistentContext(
   path.join(process.cwd(), "browser-data"),
   {
@@ -20,7 +21,7 @@ const browser = await chromium.launchPersistentContext(
       "--disable-blink-features=AutomationControlled",
     ],
     ignoreDefaultArgs: ["--enable-automation"],
-  }
+  },
 );
 
 const page = await browser.newPage();
@@ -57,7 +58,7 @@ const app = new Elysia()
       body: t.Object({
         index: t.Number(),
       }),
-    }
+    },
   )
   .post("/go-back", async () => {
     try {
@@ -87,7 +88,7 @@ const app = new Elysia()
       body: t.Object({
         url: t.String(),
       }),
-    }
+    },
   )
   .post(
     "/mouse",
@@ -103,7 +104,7 @@ const app = new Elysia()
         x: t.Number(),
         y: t.Number(),
       }),
-    }
+    },
   )
   .post(
     "/mousemove",
@@ -117,7 +118,7 @@ const app = new Elysia()
         x: t.Number(),
         y: t.Number(),
       }),
-    }
+    },
   )
   .post(
     "/scroll",
@@ -131,7 +132,7 @@ const app = new Elysia()
         deltaX: t.Number(),
         deltaY: t.Number(),
       }),
-    }
+    },
   )
   .post(
     "/keydown",
@@ -169,13 +170,13 @@ const app = new Elysia()
         key: t.String(),
         code: t.String(),
       }),
-    }
+    },
   )
   .use(
     rateLimit({
       duration: 60000, // 1 minute
       max: 20, // 20 requests per minute
-    })
+    }),
   )
   .post(
     "/openai",
@@ -195,23 +196,37 @@ const app = new Elysia()
       await page.locator("#composer-submit-button").click();
       console.log("Clicked");
       const response = await page.waitForResponse((response) =>
-        response.url().endsWith("/conversation")
+        response.url().endsWith("/conversation"),
       );
       console.log("Response received");
       const res = await response.text();
       const data: string = JSON.parse(JSON.stringify(res));
       let str = "";
-      data
-        .split("\n")
-        .filter((line) => line.trim() !== "")
-        .forEach((line) => {
-          if (!line.startsWith("data:")) return;
-          if (!line.includes("data: {")) return;
-          if (!line.includes(`"p": "/message/content`)) return;
-          line = line.replace("data: ", "");
-          let parsedLine = JSON.parse(line);
-          str += parsedLine.v[2].v;
-        });
+      const lines = data.split("\n");
+      console.log(lines.length);
+
+      try {
+        for (let i = 0; i < lines.length; i++) {
+          let line = lines[i].trim();
+
+          if (!line.startsWith("data: {")) continue;
+
+          line = line.replace("data:", "").trim();
+
+          const parsedLine = JSON.parse(line);
+          console.log(JSON.stringify(parsedLine, null, 2));
+          if (typeof parsedLine.v === "string") str += parsedLine.v;
+          if (Array.isArray(parsedLine.v)) {
+            for (const v of parsedLine.v) {
+              if (v.p.startsWith("/message/content")) str += v.v;
+              else continue;
+            }
+          }
+        }
+      } catch (error) {
+        console.log(error);
+      }
+
       await page.close();
       return { text: str };
     },
@@ -219,7 +234,7 @@ const app = new Elysia()
       body: z.object({
         text: z.string(),
       }),
-    }
+    },
   )
   .listen(4001);
 
@@ -229,6 +244,6 @@ setInterval(async () => {
   try {
     await currentPage.screenshot({ path: "screenshot.png" });
   } catch (error) {
-    console.error("Screenshot error:", error);
+    // console.error("Screenshot error:", error);
   }
 }, 300);
