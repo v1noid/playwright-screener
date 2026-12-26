@@ -1,0 +1,6987 @@
+[
+  {
+    "qst": "What is the output of `typeof null` in JavaScript?",
+    "options": ["\"null\"", "\"object\"", "\"undefined\"", "\"boolean\""],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a new array with all elements that pass a test?",
+    "options": ["map()", "filter()", "reduce()", "forEach()"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the primary difference between `let` and `var`?",
+    "options": [
+      "let supports hoisting but var does not",
+      "var is block scoped",
+      "let is block scoped",
+      "var cannot be reassigned"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `[] + []` return?",
+    "options": ["0", "undefined", "\"\"", "NaN"],
+    "ans": 2
+  },
+  {
+    "qst": "Which statement about closures is correct?",
+    "options": [
+      "Closures only work with async functions",
+      "Closures allow access to outer scope variables after execution",
+      "Closures prevent memory leaks",
+      "Closures replace classes"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of the `use strict` directive?",
+    "options": [
+      "Improve rendering performance",
+      "Enable strict parsing and error handling",
+      "Compile JavaScript to machine code",
+      "Disable asynchronous execution"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method transforms each element and returns a new array?",
+    "options": ["map()", "filter()", "find()", "some()"],
+    "ans": 0
+  },
+  {
+    "qst": "What does the `===` operator do?",
+    "options": [
+      "Compares value only",
+      "Compares type only",
+      "Compares value and type",
+      "Assigns value"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `Promise.resolve(5)`?",
+    "options": [
+      "A number",
+      "A Promise resolved with value 5",
+      "undefined",
+      "An async function"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword is used to handle errors in asynchronous code with async/await?",
+    "options": ["catch", "throw", "try...catch", "finally"],
+    "ans": 2
+  },
+  {
+    "qst": "What happens when `setTimeout(fn, 0)` is called?",
+    "options": [
+      "Runs immediately",
+      "Adds callback to event queue",
+      "Blocks execution",
+      "Creates a thread"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is event delegation?",
+    "options": [
+      "Attaching listeners to child elements only",
+      "Using a parent element to handle child events",
+      "Preventing event bubbling",
+      "Creating custom events"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which of these is NOT a primitive type in JavaScript?",
+    "options": ["string", "number", "object", "boolean"],
+    "ans": 2
+  },
+  {
+    "qst": "What is the result of `Boolean([])`?",
+    "options": ["false", "true", "undefined", "throws error"],
+    "ans": 1
+  },
+  {
+    "qst": "Why would an interviewer prefer `const` by default?",
+    "options": [
+      "It improves execution speed",
+      "It prevents reassignment and improves code predictability",
+      "It makes variables global",
+      "It allows redeclaration"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a new array with elements that pass a test function?",
+    "options": ["map()", "filter()", "reduce()", "forEach()"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the main difference between `let` and `var`?",
+    "options": [
+      "`let` is block scoped, `var` is function scoped",
+      "`var` is block scoped, `let` is global scoped",
+      "Both behave the same",
+      "`let` cannot store objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `Promise.all()` do if one promise rejects?",
+    "options": [
+      "Wait for all promises",
+      "Ignore rejected promise",
+      "Reject immediately",
+      "Retry failed promise"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword prevents reassignment of a variable binding?",
+    "options": ["static", "final", "const", "fixed"],
+    "ans": 2
+  },
+  {
+    "qst": "What does the spread operator (`...`) do for arrays?",
+    "options": [
+      "Deletes elements",
+      "Copies/expands iterable elements",
+      "Sorts arrays",
+      "Converts to string"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `[] == false`?",
+    "options": ["true", "false", "undefined", "Throws error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which event loop queue has higher priority in JavaScript runtime execution?",
+    "options": [
+      "Callback queue",
+      "Microtask queue",
+      "Timer queue",
+      "Render queue"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is closure in JavaScript?",
+    "options": [
+      "A loop construct",
+      "A function with access to its outer scope",
+      "An object method",
+      "A memory optimization"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Array.prototype.map()` return?",
+    "options": [
+      "Modified original array",
+      "Boolean",
+      "New transformed array",
+      "Single value"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the purpose of `use strict`?",
+    "options": [
+      "Increase execution speed",
+      "Enable stricter parsing and error handling",
+      "Compress code",
+      "Allow global variables"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about arrow functions is correct?",
+    "options": [
+      "They have their own `this`",
+      "They inherit `this` from surrounding scope",
+      "They can only return objects",
+      "They are hoisted like function declarations"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `setTimeout(fn, 0)` guarantee?",
+    "options": [
+      "Immediate execution",
+      "Execution after current call stack clears",
+      "Execution before promises",
+      "Synchronous execution"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `Boolean(\"0\")`?",
+    "options": ["false", "0", "true", "undefined"],
+    "ans": 2
+  },
+  {
+    "qst": "Which feature allows asynchronous code to look synchronous?",
+    "options": ["Generators", "Callbacks", "async/await", "setInterval"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log([] == false)` output?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which keyword creates a block-scoped variable?",
+    "options": ["var", "const", "let", "Both let and const"],
+    "ans": 3
+  },
+  {
+    "qst": "What does the spread operator (`...`) do in arrays?",
+    "options": [
+      "Deletes elements",
+      "Copies or expands iterable elements",
+      "Converts array to string",
+      "Freezes the array"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `Promise.resolve(5).then(console.log)` print?",
+    "options": ["Promise object", "undefined", "5", "Error"],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log(0.1 + 0.2 === 0.3)`?",
+    "options": ["true", "false", "undefined", "NaN"],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method transforms every element and returns a new array?",
+    "options": ["map()", "find()", "some()", "every()"],
+    "ans": 0
+  },
+  {
+    "qst": "What does event bubbling mean in JavaScript?",
+    "options": [
+      "Events move from child to parent",
+      "Events move from parent to child",
+      "Events stop automatically",
+      "Events execute asynchronously"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which of the following is NOT a primitive type in JavaScript?",
+    "options": ["string", "boolean", "object", "bigint"],
+    "ans": 2
+  },
+  {
+    "qst": "What is the difference between `==` and `===`?",
+    "options": [
+      "No difference",
+      "`==` compares values only, `===` compares value and type",
+      "`===` converts types automatically",
+      "`==` is faster"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `setTimeout(fn, 0)` do?",
+    "options": [
+      "Execute immediately",
+      "Add callback to event queue after current execution stack",
+      "Block execution",
+      "Run before synchronous code"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which feature allows handling asynchronous operations more cleanly than chained promises?",
+    "options": ["Generators", "async/await", "Modules", "Destructuring"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the difference between `let` and `var`?",
+    "options": [
+      "No difference",
+      "`let` is block scoped, `var` is function scoped",
+      "`var` is block scoped",
+      "`let` cannot store numbers"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword prevents reassignment of a variable reference?",
+    "options": ["let", "static", "const", "final"],
+    "ans": 2
+  },
+  {
+    "qst": "What is a closure in JavaScript?",
+    "options": [
+      "A way to close browser tabs",
+      "A function bundled with its lexical environment",
+      "An object constructor",
+      "A loop control mechanism"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `===` operator check?",
+    "options": [
+      "Value only",
+      "Reference only",
+      "Value and type equality",
+      "Memory location"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `Promise.resolve(1).then(x => x + 1)`?",
+    "options": ["2", "Promise {2}", "undefined", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `async/await` is correct?",
+    "options": [
+      "It blocks the main thread",
+      "It is syntax built on top of Promises",
+      "It replaces callbacks entirely",
+      "It only works in browsers"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is hoisting in JavaScript?",
+    "options": [
+      "Moving functions to another file",
+      "Behavior where declarations are processed before execution",
+      "Automatic optimization",
+      "Copying variables"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method removes the last element from an array?",
+    "options": ["shift()", "splice()", "pop()", "slice()"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `Object.keys({a:1,b:2})` return?",
+    "options": ["['a','b']", "[1,2]", "{a,b}", "undefined"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of the JavaScript event loop?",
+    "options": [
+      "Handle memory allocation",
+      "Execute synchronous code only",
+      "Manage execution of call stack and async tasks",
+      "Create objects automatically"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of typeof null in JavaScript?",
+    "options": ["\"null\"", "\"object\"", "\"undefined\"", "\"number\""],
+    "ans": 1
+  },
+  {
+    "qst": "What is the main difference between let and var?",
+    "options": [
+      "let is function scoped, var is block scoped",
+      "var supports constants",
+      "let is block scoped, var is function scoped",
+      "No difference"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will Promise.all() do if one promise rejects?",
+    "options": [
+      "Wait for all promises",
+      "Ignore rejected promise",
+      "Reject immediately",
+      "Return partial results"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword is used to define an asynchronous function?",
+    "options": ["async", "await", "defer", "promise"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the output of [] == false ?",
+    "options": ["true", "false", "undefined", "Throws error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which array method returns a single accumulated value?",
+    "options": ["reduce()", "filter()", "map()", "find()"],
+    "ans": 0
+  },
+  {
+    "qst": "What does the spread operator (...) do?",
+    "options": [
+      "Copies and expands iterable values",
+      "Creates private variables",
+      "Stops execution",
+      "Combines only objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of use strict in JavaScript?",
+    "options": [
+      "Improves UI rendering",
+      "Enables stricter parsing and error handling",
+      "Makes code asynchronous",
+      "Reduces memory usage"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about === is correct?",
+    "options": [
+      "Compares value only",
+      "Compares type only",
+      "Compares both value and type",
+      "Converts values automatically"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does optional chaining (?.) prevent?",
+    "options": [
+      "Infinite loops",
+      "Errors from accessing null or undefined properties",
+      "Duplicate objects",
+      "Memory leaks"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of '2' + 2 in JavaScript?",
+    "options": ["4", "22", "NaN", "Undefined"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method is used to create a new array with elements that pass a test?",
+    "options": ["map()", "reduce()", "filter()", "find()"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `[] + []` evaluate to?",
+    "options": ["0", "undefined", "\"\"", "NaN"],
+    "ans": 2
+  },
+  {
+    "qst": "What does a JavaScript Promise represent?",
+    "options": [
+      "A loop operation",
+      "An asynchronous operation result",
+      "A database connection",
+      "A class instance"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `Boolean(\"false\")` return?",
+    "options": ["false", "undefined", "true", "NaN"],
+    "ans": 2
+  },
+  {
+    "qst": "Which operator checks both value and type equality?",
+    "options": ["==", "===", "!=", "="],
+    "ans": 1
+  },
+  {
+    "qst": "What is event delegation in JavaScript?",
+    "options": [
+      "Attaching multiple listeners to child elements",
+      "Using one parent listener to handle child events",
+      "Removing event listeners automatically",
+      "Creating custom browser events"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `async/await` simplify?",
+    "options": [
+      "DOM manipulation",
+      "Object creation",
+      "Asynchronous programming with Promises",
+      "CSS rendering"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the result of `typeof NaN`?",
+    "options": ["\"NaN\"", "\"number\"", "\"undefined\"", "\"object\""],
+    "ans": 1
+  },
+  {
+    "qst": "What happens when using `const` with objects?",
+    "options": [
+      "Object becomes immutable",
+      "Properties cannot change",
+      "Reference cannot be reassigned",
+      "Object is frozen automatically"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will be the output of `typeof null` in JavaScript?",
+    "options": ["\"null\"", "\"object\"", "\"undefined\"", "\"number\""],
+    "ans": 1
+  },
+  {
+    "qst": "Which method is used to create a new array with all elements that pass a test?",
+    "options": ["map()", "filter()", "reduce()", "forEach()"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `[] == false`?",
+    "options": ["true", "false", "undefined", "TypeError"],
+    "ans": 0
+  },
+  {
+    "qst": "What does the `bind()` method do?",
+    "options": [
+      "Immediately invokes a function",
+      "Creates a new function with fixed `this` value",
+      "Copies a function",
+      "Blocks execution"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `typeof NaN`?",
+    "options": ["\"nan\"", "\"number\"", "\"undefined\"", "\"object\""],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about promises is correct?",
+    "options": [
+      "Promises execute synchronously",
+      "Promises represent future completion or failure of async operations",
+      "Promises replace functions",
+      "Promises cannot be chained"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of `async/await`?",
+    "options": [
+      "To make code synchronous",
+      "To simplify working with Promises",
+      "To replace callbacks entirely",
+      "To improve memory usage"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method converts a JSON string into a JavaScript object?",
+    "options": [
+      "JSON.parse()",
+      "JSON.stringify()",
+      "Object.parse()",
+      "JSON.convert()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `[] == false` evaluate to?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "What does the spread operator (`...`) do in JavaScript?",
+    "options": [
+      "Combines or expands iterable elements",
+      "Creates classes",
+      "Declares variables",
+      "Defines promises"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which array method executes a reducer function and returns a single value?",
+    "options": ["reduce()", "map()", "forEach()", "some()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will `Array.isArray([])` return?",
+    "options": ["false", "undefined", "true", "null"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `[] == false` return?",
+    "options": ["true", "false", "undefined", "TypeError"],
+    "ans": 0
+  },
+  {
+    "qst": "Which array method creates a new array without modifying the original array?",
+    "options": ["splice()", "push()", "slice()", "pop()"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log(typeof NaN)` output?",
+    "options": ["\"NaN\"", "\"number\"", "\"undefined\"", "\"object\""],
+    "ans": 1
+  },
+  {
+    "qst": "Which method is used to add one or more elements at the end of an array?",
+    "options": ["shift()", "unshift()", "push()", "concat()"],
+    "ans": 2
+  },
+  {
+    "qst": "What will happen if an exception is thrown inside an async function?",
+    "options": [
+      "Application crashes",
+      "Promise gets rejected",
+      "Function returns null",
+      "Execution continues silently"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of the `bind()` method?",
+    "options": [
+      "Creates a new array",
+      "Binds a function to a specific `this` context",
+      "Stops execution",
+      "Converts objects into strings"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method is used to create a new array containing only elements that pass a condition?",
+    "options": ["map()", "reduce()", "filter()", "forEach()"],
+    "ans": 2
+  },
+  {
+    "qst": "What is the main purpose of JavaScript closures?",
+    "options": [
+      "To stop execution",
+      "To preserve access to outer scope variables",
+      "To improve rendering speed",
+      "To create classes"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `Promise.resolve(5).then(x => x * 2)`?",
+    "options": ["10", "5", "Promise object", "undefined"],
+    "ans": 0
+  },
+  {
+    "qst": "What will `typeof NaN` return?",
+    "options": ["\"nan\"", "\"number\"", "\"undefined\"", "\"object\""],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `const` is correct?",
+    "options": [
+      "Value can always be reassigned",
+      "Variable must be initialized during declaration",
+      "It creates global variables",
+      "It prevents object mutation"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the spread operator `...` do in arrays?",
+    "options": [
+      "Deletes elements",
+      "Copies or expands iterable elements",
+      "Converts arrays to strings",
+      "Creates loops"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which lifecycle of the event loop executes Promise callbacks?",
+    "options": ["Call Stack", "Microtask Queue", "Callback Queue", "Heap"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `let` and `var` is correct?",
+    "options": [
+      "`var` is block scoped and `let` is function scoped",
+      "`let` is block scoped and `var` is function scoped",
+      "Both are block scoped",
+      "Both are function scoped"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of closures in JavaScript?",
+    "options": [
+      "To style web pages",
+      "To preserve access to outer scope variables after execution",
+      "To define classes",
+      "To optimize network requests"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a new array without modifying the original array?",
+    "options": ["splice()", "push()", "slice()", "pop()"],
+    "ans": 2
+  },
+  {
+    "qst": "Which of the following is asynchronous by default?",
+    "options": ["for loop", "setTimeout()", "JSON.parse()", "Array.map()"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `Promise.all()` when one promise rejects?",
+    "options": [
+      "Returns partial success results",
+      "Waits for all promises and ignores errors",
+      "Rejects immediately",
+      "Returns undefined"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which array method is best for transforming every element into a new array?",
+    "options": ["filter()", "reduce()", "map()", "find()"],
+    "ans": 2
+  },
+  {
+    "qst": "What does `bind()` do in JavaScript?",
+    "options": [
+      "Creates a copy of an object",
+      "Binds a function to a specific `this` context",
+      "Executes a function immediately",
+      "Creates promises"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which feature allows splitting code into reusable modules?",
+    "options": ["Callbacks", "Modules using import/export", "Closures", "IIFE"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the main advantage of using async/await?",
+    "options": [
+      "Improves rendering speed",
+      "Makes asynchronous code easier to read and maintain",
+      "Removes promises entirely",
+      "Makes code synchronous"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement correctly describes closures in JavaScript?",
+    "options": [
+      "Functions that execute only once",
+      "Functions bundled with their lexical environment",
+      "Objects with private methods only",
+      "Variables declared globally"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `===` check in JavaScript?",
+    "options": [
+      "Only value equality",
+      "Only type equality",
+      "Both value and type equality",
+      "Reference equality only"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does the event loop handle in JavaScript?",
+    "options": [
+      "Memory allocation",
+      "Execution of asynchronous callbacks",
+      "DOM rendering only",
+      "Variable hoisting"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `Boolean([])`?",
+    "options": ["false", "undefined", "true", "null"],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword is used to handle asynchronous operations more cleanly than chained promises?",
+    "options": ["await", "yield", "return", "break"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of `bind()`?",
+    "options": [
+      "Create arrays",
+      "Set the `this` context of a function",
+      "Clone objects",
+      "Stop event propagation"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `Array.isArray({})` return?",
+    "options": ["true", "null", "undefined", "false"],
+    "ans": 3
+  },
+  {
+    "qst": "What happens when using `map()` on an array?",
+    "options": [
+      "Modifies the original array directly",
+      "Returns a new transformed array",
+      "Removes duplicate values",
+      "Sorts the array"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of optional chaining (`?.`)?",
+    "options": [
+      "Loop through objects",
+      "Safely access nested properties",
+      "Create classes",
+      "Declare constants"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `Promise.resolve(5).then(x => x * 2)`?",
+    "options": ["10", "Promise {10}", "undefined", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "What will be the output of typeof null in JavaScript?",
+    "options": ["\"null\"", "\"object\"", "\"undefined\"", "\"number\""],
+    "ans": 1
+  },
+  {
+    "qst": "What does the === operator compare?",
+    "options": [
+      "Only value",
+      "Only type",
+      "Value and type",
+      "Object references only"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which array method transforms all elements and returns a new array?",
+    "options": ["filter()", "map()", "find()", "some()"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of Boolean([])?",
+    "options": ["false", "true", "undefined", "Throws error"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about async/await is correct?",
+    "options": [
+      "await can only be used inside async functions",
+      "async makes code synchronous",
+      "await blocks the browser thread",
+      "async returns undefined"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of Object.freeze()?",
+    "options": [
+      "Delete object properties",
+      "Prevent modifications to an object",
+      "Clone an object",
+      "Convert object to JSON"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the spread operator (...) do for arrays?",
+    "options": [
+      "Merges or expands iterable elements",
+      "Deletes array items",
+      "Creates nested arrays",
+      "Sorts arrays"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which data type is NOT primitive in JavaScript?",
+    "options": ["string", "boolean", "object", "number"],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword prevents reassignment of a variable but allows mutation of objects?",
+    "options": ["var", "let", "const", "static"],
+    "ans": 2
+  },
+  {
+    "qst": "What does the `this` keyword refer to inside an arrow function?",
+    "options": [
+      "The function object",
+      "Global object only",
+      "The surrounding lexical context",
+      "Always undefined"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will happen if an async function returns a value?",
+    "options": [
+      "Returns undefined",
+      "Throws an error",
+      "Wraps the value in a resolved Promise",
+      "Returns synchronously"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log(typeof NaN)`?",
+    "options": ["\"nan\"", "\"number\"", "\"undefined\"", "\"object\""],
+    "ans": 1
+  },
+  {
+    "qst": "Which JavaScript feature allows unpacking values from arrays or properties from objects?",
+    "options": ["Destructuring", "Inheritance", "Currying", "Hoisting"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the main difference between `map()` and `forEach()`?",
+    "options": [
+      "map() mutates original array",
+      "forEach() returns a new transformed array",
+      "map() returns a new array while forEach() does not",
+      "There is no difference"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does the `map()` method return?",
+    "options": [
+      "A filtered array",
+      "A new transformed array",
+      "The original array",
+      "A boolean"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `Promise.resolve(5).then(x => x * 2)` resolve to?",
+    "options": ["5", "10", "undefined", "Promise Error"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `===` is correct?",
+    "options": [
+      "Compares values only",
+      "Compares values and types",
+      "Converts types automatically",
+      "Checks references only"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of the `async` keyword?",
+    "options": [
+      "Creates a class",
+      "Defines asynchronous functions",
+      "Declares variables",
+      "Stops execution"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method removes the last element?",
+    "options": ["shift()", "pop()", "splice()", "slice()"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Object.freeze()` do?",
+    "options": [
+      "Deletes properties",
+      "Makes object immutable for modification",
+      "Creates deep copy",
+      "Converts object to JSON"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which feature allows unpacking values from arrays or objects?",
+    "options": ["Spread operator", "Destructuring", "Hoisting", "Currying"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about JavaScript promises is correct?",
+    "options": [
+      "Promises run synchronously",
+      "A promise can only be pending",
+      "A promise can be fulfilled, rejected, or pending",
+      "Promises replace async functions"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does the optional chaining operator `?.` do?",
+    "options": [
+      "Assign values conditionally",
+      "Safely access nested properties",
+      "Create optional parameters",
+      "Merge objects"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which event loop queue has higher priority?",
+    "options": [
+      "Callback Queue",
+      "Microtask Queue",
+      "Render Queue",
+      "Animation Queue"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(0.1 + 0.2 === 0.3)` return?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "What does the spread operator (`...`) do with arrays?",
+    "options": [
+      "Deletes elements",
+      "Expands iterable elements",
+      "Converts array to object",
+      "Loops automatically"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which of the following is true about `===`?",
+    "options": [
+      "Checks value only",
+      "Performs type coercion",
+      "Checks value and type",
+      "Works only with numbers"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the result of `Promise.all()` if one promise rejects?",
+    "options": [
+      "Returns partial results",
+      "Rejects immediately",
+      "Ignores rejection",
+      "Retries automatically"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `typeof null` return in JavaScript?",
+    "options": ["\"null\"", "\"object\"", "\"undefined\"", "\"boolean\""],
+    "ans": 1
+  },
+  {
+    "qst": "Which equality operator compares both value and type?",
+    "options": ["==", "===", "!=", "="],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(0.1 + 0.2 === 0.3)`?",
+    "options": ["true", "false", "undefined", "TypeError"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a shallow copy of an array?",
+    "options": ["splice()", "slice()", "concat()", "Both slice() and concat()"],
+    "ans": 3
+  },
+  {
+    "qst": "What is the purpose of the `finally` block in a try-catch statement?",
+    "options": [
+      "Executes only on errors",
+      "Executes only if catch runs",
+      "Always executes after try/catch",
+      "Skips exceptions"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log('5' - 2)`?",
+    "options": ["52", "3", "NaN", "TypeError"],
+    "ans": 1
+  },
+  {
+    "qst": "Which operator is used to safely access nested object properties?",
+    "options": ["??", "?.", "=>", "&&"],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `bind()` method return?",
+    "options": [
+      "A copied object",
+      "A new function with bound context",
+      "A promise",
+      "An array"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log([1,2,3] + [4,5])`?",
+    "options": ["[1,2,3,4,5]", "1,2,34,5", "NaN", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the default value of `this` inside a regular function in strict mode?",
+    "options": ["window", "global", "undefined", "the function itself"],
+    "ans": 2
+  },
+  {
+    "qst": "Which collection type allows keys of any data type and preserves insertion order?",
+    "options": ["Object", "Set", "Map", "WeakSet"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `Number('')` return?",
+    "options": ["NaN", "0", "undefined", "null"],
+    "ans": 1
+  },
+  {
+    "qst": "Which JavaScript method executes a reducer function over an array?",
+    "options": ["filter()", "reduce()", "every()", "find()"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log(!!'JavaScript')`?",
+    "options": ["false", "true", "undefined", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `Symbol` type primarily provide?",
+    "options": [
+      "Numeric precision",
+      "Unique identifiers",
+      "Array indexing",
+      "Function overloading"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(typeof undefined)`?",
+    "options": ["\"null\"", "\"object\"", "\"undefined\"", "\"string\""],
+    "ans": 2
+  },
+  {
+    "qst": "Which method is used to merge properties from one or more objects into a target object?",
+    "options": [
+      "Object.assign()",
+      "Object.merge()",
+      "Object.copy()",
+      "Object.combine()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `parseInt('101', 2)` return?",
+    "options": ["101", "5", "2", "NaN"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log([] === [])`?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword prevents reassignment but allows object mutation?",
+    "options": ["var", "let", "const", "static"],
+    "ans": 2
+  },
+  {
+    "qst": "What does the `every()` array method return?",
+    "options": [
+      "A transformed array",
+      "First matching element",
+      "Boolean indicating all elements pass",
+      "Total count"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `Math.max()` return when called with no arguments?",
+    "options": ["0", "null", "Infinity", "-Infinity"],
+    "ans": 3
+  },
+  {
+    "qst": "Which mechanism allows asynchronous code to appear synchronous?",
+    "options": [
+      "Generators",
+      "Promises with async/await",
+      "Closures",
+      "Callbacks"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log('2' * '3')`?",
+    "options": ["6", "23", "NaN", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of `Object.keys()`?",
+    "options": [
+      "Returns object values",
+      "Returns enumerable property names",
+      "Returns nested objects",
+      "Deletes object keys"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `find()` method return if no element matches?",
+    "options": ["false", "null", "undefined", "0"],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log(1 < 2 < 3)`?",
+    "options": ["true", "false", "NaN", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which JavaScript feature allows creating reusable object blueprints?",
+    "options": [
+      "Constructor functions and classes",
+      "Arrays",
+      "Modules",
+      "Promises"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `new Set([1,1,2,3]).size` return?",
+    "options": ["4", "3", "2", "1"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the main purpose of the `WeakMap` object?",
+    "options": [
+      "Store ordered values",
+      "Store key-value pairs with object keys and weak references",
+      "Create immutable objects",
+      "Perform deep cloning"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log('10' + 5 - 3)`?",
+    "options": ["102", "105", "102", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method converts all elements of an array into a single string?",
+    "options": ["join()", "merge()", "combine()", "concat()"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the result of `Object.is(NaN, NaN)`?",
+    "options": ["false", "true", "undefined", "TypeError"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(3 ** 2 ** 2)` output?",
+    "options": ["36", "81", "18", "9"],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method returns a portion of an array without modifying the original?",
+    "options": ["splice()", "slice()", "shift()", "reverse()"],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `??` operator return?",
+    "options": [
+      "First truthy value",
+      "Right value only if left is null or undefined",
+      "Boolean result",
+      "Last defined variable"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `Boolean([])` evaluate to?",
+    "options": ["false", "true", "undefined", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "Which built-in object is commonly used to work with dates and times?",
+    "options": ["Clock", "Timer", "Date", "Time"],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log([...'abc'])`?",
+    "options": ["['abc']", "['a','b','c']", "abc", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `some()` array method return?",
+    "options": [
+      "First element",
+      "Boolean indicating at least one match",
+      "New array",
+      "Total matches"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What happens when `delete` is used on an array element?",
+    "options": [
+      "Array shrinks",
+      "Element becomes empty but length remains",
+      "Entire array is deleted",
+      "Throws error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which function schedules repeated execution at fixed intervals?",
+    "options": [
+      "setTimeout()",
+      "setInterval()",
+      "requestIdleCallback()",
+      "queueMicrotask()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Number.isInteger(4.0))` output?",
+    "options": ["true", "false", "NaN", "undefined"],
+    "ans": 0
+  },
+  {
+    "qst": "Which statement about `for...of` is correct?",
+    "options": [
+      "Iterates over object keys",
+      "Iterates over iterable values",
+      "Only works with arrays",
+      "Returns indexes"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(typeof function() {})`?",
+    "options": ["\"object\"", "\"function\"", "\"method\"", "\"undefined\""],
+    "ans": 1
+  },
+  {
+    "qst": "Which method removes the first element from an array and returns it?",
+    "options": ["pop()", "shift()", "unshift()", "slice()"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log(+'42')`?",
+    "options": ["\"42\"", "42", "NaN", "undefined"],
+    "ans": 1
+  },
+  {
+    "qst": "Which object method prevents adding new properties but allows modifying existing ones?",
+    "options": [
+      "Object.freeze()",
+      "Object.preventExtensions()",
+      "Object.seal()",
+      "Object.lock()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log('5' == 5 && '5' === 5)` return?",
+    "options": ["true", "false", "undefined", "TypeError"],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method executes a function for each element without returning a new array?",
+    "options": ["map()", "forEach()", "reduce()", "filter()"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of `clearTimeout()`?",
+    "options": [
+      "Restart a timeout",
+      "Pause a timeout",
+      "Cancel a scheduled timeout",
+      "Delete all timers"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.floor(4.9))`?",
+    "options": ["5", "4.9", "4", "Error"],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword is used to inherit from a class in JavaScript?",
+    "options": ["inherits", "extends", "super", "prototype"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Array.from('JS')` return?",
+    "options": ["['JS']", "['J','S']", "['J']", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(2 == '2' && 2 !== '2')` output?",
+    "options": ["true", "false", "undefined", "NaN"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns the index of the first matching array element?",
+    "options": ["find()", "findIndex()", "indexOfAll()", "search()"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Object.values()` return?",
+    "options": [
+      "Array of keys",
+      "Array of values",
+      "Object entries",
+      "Boolean"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(String(false))`?",
+    "options": ["false", "\"false\"", "0", "undefined"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `class` in JavaScript is correct?",
+    "options": [
+      "Classes are not functions",
+      "Classes are syntactic sugar over prototypes",
+      "Classes support multiple inheritance",
+      "Classes are immutable"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(typeof Symbol('id'))`?",
+    "options": ["\"symbol\"", "\"object\"", "\"string\"", "\"function\""],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a new array containing elements that pass a test?",
+    "options": ["filter()", "map()", "reduce()", "forEach()"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the output of `console.log(parseFloat('12.99px'))`?",
+    "options": ["12", "12.99", "NaN", "undefined"],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword allows exiting a loop immediately?",
+    "options": ["continue", "break", "return", "stop"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log([1,2] instanceof Array)` return?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of `Object.entries()`?",
+    "options": [
+      "Returns array of key-value pairs",
+      "Returns only keys",
+      "Returns only values",
+      "Clones object"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(5 % 2)` output?",
+    "options": ["2.5", "1", "0", "5"],
+    "ans": 1
+  },
+  {
+    "qst": "Which loop guarantees at least one execution?",
+    "options": ["for", "while", "do...while", "for...in"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log('a'.repeat(3))` return?",
+    "options": ["aaa", "a3", "['a','a','a']", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method checks whether an array includes a specific value?",
+    "options": ["contains()", "exists()", "includes()", "has()"],
+    "ans": 2
+  },
+  {
+    "qst": "What does `Number.isNaN('abc')` return?",
+    "options": ["true", "false", "NaN", "undefined"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log(Math.trunc(8.75))`?",
+    "options": ["9", "8.75", "8", "7"],
+    "ans": 2
+  },
+  {
+    "qst": "Which statement about template literals is correct?",
+    "options": [
+      "They use single quotes",
+      "They support embedded expressions",
+      "They only work with strings",
+      "They replace concatenation automatically"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(new Array(3).length)` output?",
+    "options": ["0", "1", "3", "undefined"],
+    "ans": 2
+  },
+  {
+    "qst": "Which operator checks whether a property exists in an object?",
+    "options": ["exists", "contains", "in", "has"],
+    "ans": 2
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.ceil(-4.7))`?",
+    "options": ["-5", "-4", "4", "5"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a new array by flattening nested arrays one level deep?",
+    "options": ["flat()", "flatten()", "reduce()", "concat()"],
+    "ans": 0
+  },
+  {
+    "qst": "What does `encodeURIComponent()` primarily do?",
+    "options": [
+      "Encrypts strings",
+      "Encodes URI components safely",
+      "Converts JSON",
+      "Creates URLs"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('hello'.charAt(1))` output?",
+    "options": ["h", "e", "l", "o"],
+    "ans": 1
+  },
+  {
+    "qst": "Which object is used to perform regular expression operations?",
+    "options": ["Regex", "Pattern", "RegExp", "Match"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log([10,20,30].at(-1))` return?",
+    "options": ["10", "20", "30", "undefined"],
+    "ans": 2
+  },
+  {
+    "qst": "Which method converts an object into a JSON string?",
+    "options": [
+      "JSON.parse()",
+      "JSON.stringify()",
+      "JSON.objectify()",
+      "JSON.encode()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `console.log(Math.sign(-8))`?",
+    "options": ["-1", "0", "1", "8"],
+    "ans": 0
+  },
+  {
+    "qst": "Which statement about `const` arrays is correct?",
+    "options": [
+      "Elements cannot change",
+      "Reference cannot be reassigned",
+      "Array becomes immutable",
+      "Methods cannot be called"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('JavaScript'.startsWith('Java'))` output?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which array method combines all elements into a string separated by a delimiter?",
+    "options": ["join()", "split()", "concat()", "merge()"],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Date.now()` return?",
+    "options": [
+      "Formatted date string",
+      "Current timestamp in milliseconds",
+      "Current timezone",
+      "Date object"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.min(7,3,9))` output?",
+    "options": ["9", "7", "3", "0"],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword is used to throw a custom error?",
+    "options": ["catch", "throw", "error", "raise"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Array.of(5))` return?",
+    "options": ["5", "[5]", "[]", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(~5)`?",
+    "options": ["-6", "6", "-5", "5"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a new iterator containing object key-value pairs?",
+    "options": [
+      "Object.keys()",
+      "Object.values()",
+      "Object.entries()",
+      "Object.pairs()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does `Array.prototype.fill()` do?",
+    "options": [
+      "Removes empty slots",
+      "Fills array elements with a static value",
+      "Creates nested arrays",
+      "Filters values"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('7' > '42')` return?",
+    "options": ["true", "false", "NaN", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which built-in method removes whitespace from both ends of a string?",
+    "options": ["clean()", "trim()", "strip()", "slice()"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Object.is(+0, -0))` output?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `WeakSet` is correct?",
+    "options": [
+      "Stores primitive values only",
+      "Stores objects with weak references",
+      "Maintains indexes",
+      "Allows duplicate entries"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log(Math.pow(2, 5))`?",
+    "options": ["10", "25", "32", "64"],
+    "ans": 2
+  },
+  {
+    "qst": "Which string method extracts a section and returns it as a new string?",
+    "options": ["splice()", "slice()", "split()", "replace()"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(8 && 0 && 5)` return?",
+    "options": ["8", "0", "5", "true"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method converts a string to lowercase?",
+    "options": ["toLowerCase()", "lower()", "makeLower()", "convertLower()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Number.parseInt('15px'))` output?",
+    "options": ["15", "NaN", "undefined", "0"],
+    "ans": 0
+  },
+  {
+    "qst": "Which operator is used to delete an object property?",
+    "options": ["remove", "delete", "unset", "drop"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log(Array(2).fill('x'))`?",
+    "options": ["['x','x']", "['x']", "[]", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns the Unicode value of a character at a given position?",
+    "options": ["charCodeAt()", "codePoint()", "unicode()", "charValue()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will be the output of `console.log(1 + true)`?",
+    "options": ["2", "true1", "NaN", "undefined"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns the last index of a specified value in an array?",
+    "options": ["indexOf()", "lastIndexOf()", "findIndex()", "search()"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `String.raw()` primarily do?",
+    "options": [
+      "Removes escape characters",
+      "Returns raw string literals",
+      "Encodes strings",
+      "Parses JSON"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.round(4.49))` return?",
+    "options": ["4", "5", "4.5", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which statement about `Object.create()` is correct?",
+    "options": [
+      "Creates an object with a specified prototype",
+      "Clones arrays",
+      "Creates classes",
+      "Freezes objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log('abc'.indexOf('b'))` output?",
+    "options": ["0", "1", "2", "-1"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method removes elements from an array and optionally inserts new ones?",
+    "options": ["slice()", "splice()", "cut()", "replace()"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Boolean(NaN))` return?",
+    "options": ["true", "false", "NaN", "undefined"],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword accesses the parent class constructor?",
+    "options": ["base", "prototype", "super", "parent"],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log(Math.abs(-12))`?",
+    "options": ["-12", "12", "0", "NaN"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method tests whether at least one character matches a pattern?",
+    "options": ["search()", "match()", "test()", "exec()"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log('5'.padStart(3,'0'))` return?",
+    "options": ["500", "055", "005", "0005"],
+    "ans": 2
+  },
+  {
+    "qst": "Which object method checks whether a property belongs directly to an object?",
+    "options": ["hasOwnProperty()", "includes()", "belongsTo()", "contains()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Array.from({length:3}, (_,i)=>i))` output?",
+    "options": ["[0,1,2]", "[1,2,3]", "[3]", "[]"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a primitive string value from a String object?",
+    "options": ["toString()", "valueOf()", "primitive()", "string()"],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(10 ?? 20)`?",
+    "options": ["10", "20", "null", "undefined"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a new string with matched text replaced?",
+    "options": ["replace()", "modify()", "swap()", "change()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Math.imul(2, 4))` return?",
+    "options": ["6", "8", "24", "NaN"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `Number.MAX_SAFE_INTEGER` is correct?",
+    "options": [
+      "Largest floating-point number",
+      "Largest integer accurately representable in JavaScript",
+      "Maximum array length",
+      "Highest value of BigInt"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(['a','b','c'].reverse())` output?",
+    "options": ["['c','b','a']", "['a','b','c']", "['c']", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method converts a string into an array using a separator?",
+    "options": ["join()", "split()", "slice()", "divide()"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Object.getPrototypeOf()` return?",
+    "options": [
+      "Object keys",
+      "Object prototype",
+      "Object values",
+      "Constructor name"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.sqrt(144))` output?",
+    "options": ["10", "11", "12", "14"],
+    "ans": 2
+  },
+  {
+    "qst": "Which method checks if a string ends with a specific substring?",
+    "options": ["endsWith()", "finish()", "tail()", "stopWith()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(!!0)` return?",
+    "options": ["true", "false", "0", "undefined"],
+    "ans": 1
+  },
+  {
+    "qst": "Which built-in object handles arbitrary precision integers?",
+    "options": ["Number", "Integer", "BigInt", "Decimal"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log([1,[2,[3]]].flat(2))` output?",
+    "options": ["[1,2,[3]]", "[1,2,3]", "[[1,2,3]]", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns the first index where a substring appears?",
+    "options": ["find()", "search()", "indexOf()", "locate()"],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log(Math.cbrt(27))`?",
+    "options": ["9", "3", "27", "1"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns an array iterator for object keys?",
+    "options": ["keys()", "entries()", "values()", "iterator()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.clz32(1))`?",
+    "options": ["31", "32", "1", "0"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a shallow copy of a portion of an array into a new array object?",
+    "options": ["copyWithin()", "slice()", "splice()", "flat()"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Reflect.has(obj, key)` do?",
+    "options": [
+      "Deletes a property",
+      "Checks if a property exists",
+      "Copies an object",
+      "Locks an object"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Number.isFinite(Infinity))` return?",
+    "options": ["true", "false", "NaN", "undefined"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `copyWithin()` is correct?",
+    "options": [
+      "Creates a new array",
+      "Copies part of an array within the same array",
+      "Converts arrays to objects",
+      "Removes duplicates"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.fround(1.337))` return?",
+    "options": [
+      "Exactly 1.337",
+      "Nearest 32-bit float approximation",
+      "NaN",
+      "1"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns the primitive value of a Date object?",
+    "options": ["toJSON()", "valueOf()", "getTime()", "toISOString()"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Object.isExtensible({}))` output?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method creates a new array from array-like or iterable objects?",
+    "options": [
+      "Array.from()",
+      "Array.make()",
+      "Array.create()",
+      "Array.new()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log('javascript'.substring(4,10))` return?",
+    "options": ["script", "cript", "scrip", "java"],
+    "ans": 0
+  },
+  {
+    "qst": "Which statement about `Reflect.ownKeys()` is correct?",
+    "options": [
+      "Returns enumerable keys only",
+      "Returns all own property keys including symbols",
+      "Returns values only",
+      "Returns prototype keys"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.hypot(3,4))` output?",
+    "options": ["12", "25", "5", "7"],
+    "ans": 2
+  },
+  {
+    "qst": "Which method returns a locale-sensitive string representation of a number?",
+    "options": ["toLocaleString()", "toString()", "format()", "stringify()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Number.isSafeInteger(9007199254740991))` return?",
+    "options": ["true", "false", "NaN", "undefined"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns an iterator over string Unicode code points?",
+    "options": ["entries()", "values()", "Symbol.iterator", "charCodeAt()"],
+    "ans": 2
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.log2(32))`?",
+    "options": ["4", "5", "32", "2"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method determines whether all elements in a typed array satisfy a condition?",
+    "options": ["some()", "every()", "check()", "verify()"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Object.getOwnPropertyNames()` return?",
+    "options": [
+      "Only enumerable property names",
+      "All own string property names",
+      "Only symbol properties",
+      "Prototype chain properties"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Number.parseFloat('3.14e2'))` output?",
+    "options": ["3.14", "314", "NaN", "3"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `structuredClone()` is correct?",
+    "options": [
+      "Creates a deep clone of supported values",
+      "Performs shallow copy",
+      "Converts to JSON",
+      "Only clones arrays"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Math.expm1(1))` approximately return?",
+    "options": ["1", "1.718", "2.718", "0.718"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns a new typed array view over the same ArrayBuffer?",
+    "options": ["subarray()", "slice()", "clone()", "copy()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Object.isSealed({}))` return?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method retrieves the descriptor of an object's own property?",
+    "options": [
+      "Object.getOwnPropertyDescriptor()",
+      "Object.describe()",
+      "Object.propertyInfo()",
+      "Object.getDescriptor()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Math.log10(1000))` output?",
+    "options": ["2", "3", "10", "100"],
+    "ans": 1
+  },
+  {
+    "qst": "Which object provides static methods for interceptable JavaScript operations?",
+    "options": ["Proxy", "Reflect", "Handler", "Symbol"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('42'.padEnd(5,'0'))` return?",
+    "options": ["42000", "00042", "420", "42"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns the number of milliseconds between a date and January 1, 1970 UTC?",
+    "options": ["getMilliseconds()", "getTime()", "value()", "timestamp()"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.trunc(-8.9))` output?",
+    "options": ["-9", "-8", "8", "0"],
+    "ans": 1
+  },
+  {
+    "qst": "Which static method converts key-value pairs into an object?",
+    "options": [
+      "Object.entries()",
+      "Object.assign()",
+      "Object.fromEntries()",
+      "Object.keys()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.log1p(Math.E - 1))`?",
+    "options": ["0", "1", "2.718", "NaN"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns a new array with elements sorted according to a compare function without mutating the original array?",
+    "options": ["sort()", "toSorted()", "orderBy()", "sorted()"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Object.getOwnPropertySymbols()` return?",
+    "options": [
+      "All object keys",
+      "Only symbol properties of an object",
+      "Enumerable string keys",
+      "Prototype symbols"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Number.parseInt('0xF'))` output?",
+    "options": ["0", "15", "NaN", "16"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `ArrayBuffer` is correct?",
+    "options": [
+      "Stores raw binary data",
+      "Stores JSON data",
+      "Only supports strings",
+      "Cannot be shared"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Math.sinh(0))` return?",
+    "options": ["1", "0", "Infinity", "NaN"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a new array with elements copied from a specified range within the same array?",
+    "options": ["copyWithin()", "slice()", "fill()", "subarray()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Object.isFrozen(Object.freeze({})))` output?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns an array containing enumerable symbol properties of an object?",
+    "options": [
+      "Object.symbols()",
+      "Object.keys()",
+      "Object.getOwnPropertySymbols()",
+      "Reflect.keys()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log(Math.tanh(0))` output?",
+    "options": ["1", "0", "-1", "NaN"],
+    "ans": 1
+  },
+  {
+    "qst": "Which object enables custom behavior for fundamental operations like property access?",
+    "options": ["Reflect", "Proxy", "WeakMap", "Map"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('abc'.codePointAt(1))` return?",
+    "options": ["97", "98", "99", "100"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a locale-aware date string?",
+    "options": [
+      "toLocaleDateString()",
+      "toDateString()",
+      "formatDate()",
+      "dateString()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Number.EPSILON > 0)` output?",
+    "options": ["true", "false", "undefined", "NaN"],
+    "ans": 0
+  },
+  {
+    "qst": "Which static array method checks whether a value is an array?",
+    "options": [
+      "Array.check()",
+      "Array.isArray()",
+      "Array.verify()",
+      "Array.test()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.acosh(1))`?",
+    "options": ["0", "1", "Infinity", "NaN"],
+    "ans": 0
+  },
+  {
+    "qst": "Which array method returns a new array with elements removed based on a callback without modifying the original array?",
+    "options": ["filter()", "splice()", "remove()", "delete()"],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Object.hasOwn()` check?",
+    "options": [
+      "Whether an object inherits a property",
+      "Whether an object directly owns a property",
+      "Whether a property is enumerable",
+      "Whether an object is sealed"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Number.parseInt('1010', 2))` output?",
+    "options": ["8", "10", "1010", "2"],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `Uint8Array` is correct?",
+    "options": [
+      "Stores 8-bit unsigned integers",
+      "Stores UTF-8 strings",
+      "Stores floating point values",
+      "Stores objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Math.asinh(0))` return?",
+    "options": ["0", "1", "Infinity", "NaN"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a new array with a value inserted at a specified index without mutating the original?",
+    "options": ["with()", "toSpliced()", "splice()", "insert()"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Object.is({}, {}))` output?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns all enumerable own property values of an object?",
+    "options": [
+      "Object.keys()",
+      "Object.values()",
+      "Object.entries()",
+      "Object.props()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.atanh(0))` output?",
+    "options": ["1", "0", "-1", "Infinity"],
+    "ans": 1
+  },
+  {
+    "qst": "Which built-in structure preserves insertion order and stores unique values only?",
+    "options": ["Map", "Set", "WeakMap", "Object"],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('JavaScript'.includes('Script'))` return?",
+    "options": ["true", "false", "undefined", "Error"],
+    "ans": 0
+  },
+  {
+    "qst": "Which method creates a new string by repeating the original string a specified number of times?",
+    "options": ["repeat()", "duplicate()", "multiply()", "clone()"],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Number.isFinite('100'))` output?",
+    "options": ["true", "false", "NaN", "undefined"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns a new array with one level of nested arrays concatenated?",
+    "options": ["flat()", "concat()", "flatMap()", "reduce()"],
+    "ans": 2
+  },
+  {
+    "qst": "What will `typeof null` return?",
+    "options": ["\"null\"", "\"object\"", "\"undefined\"", "\"boolean\""],
+    "ans": 1
+  },
+  {
+    "qst": "What will `typeof NaN` return?",
+    "options": ["\"NaN\"", "\"number\"", "\"undefined\"", "\"object\""],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log([] === [])`?",
+    "options": ["true", "false", "undefined", "throws error"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log({} === {})`?",
+    "options": ["true", "false", "undefined", "throws error"],
+    "ans": 1
+  },
+  {
+    "qst": "Why is `[] === []` false?",
+    "options": [
+      "Arrays are compared by reference",
+      "Arrays cannot be compared",
+      "Empty arrays are falsy",
+      "Strict equality is disabled for arrays"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(typeof [])` print?",
+    "options": ["\"array\"", "\"object\"", "\"list\"", "\"undefined\""],
+    "ans": 1
+  },
+  {
+    "qst": "How do you correctly check if a value is an array?",
+    "options": [
+      "typeof value === 'array'",
+      "value.isArray()",
+      "Array.isArray(value)",
+      "value instanceof String"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the result of `null == undefined`?",
+    "options": ["true", "false", "null", "throws error"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the result of `null === undefined`?",
+    "options": ["true", "false", "null", "throws error"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `0 == false`?",
+    "options": ["true", "false", "0", "throws error"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the result of `0 === false`?",
+    "options": ["true", "false", "0", "throws error"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `'5' + 2`?",
+    "options": ["7", "'52'", "NaN", "throws error"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `'5' - 2`?",
+    "options": ["3", "'3'", "NaN", "throws error"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the result of `true + true`?",
+    "options": ["true", "2", "1", "NaN"],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `false + 1`?",
+    "options": ["false", "1", "0", "NaN"],
+    "ans": 1
+  },
+  {
+    "qst": "Which operator checks both value and type?",
+    "options": ["==", "===", "=", "!="],
+    "ans": 1
+  },
+  {
+    "qst": "Which value is falsy?",
+    "options": ["\"0\"", "[]", "{}", "0"],
+    "ans": 3
+  },
+  {
+    "qst": "Which value is truthy?",
+    "options": ["false", "0", "\"\"", "NaN"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Number.isNaN('abc')` return?",
+    "options": ["true", "false", "NaN", "throws error"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `isNaN('abc')` return?",
+    "options": ["true", "false", "NaN", "throws error"],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Object.is(NaN, NaN)` return?",
+    "options": ["true", "false", "undefined", "throws error"],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Object.is(0, -0)` return?",
+    "options": ["true", "false", "undefined", "throws error"],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword declares a block-scoped variable?",
+    "options": ["var", "let", "function", "this"],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword declares a constant binding?",
+    "options": ["var", "let", "const", "static"],
+    "ans": 2
+  },
+  {
+    "qst": "Can properties of a `const` object be changed?",
+    "options": [
+      "No, never",
+      "Yes, if the object is not frozen",
+      "Only in strict mode",
+      "Only with Object.assign"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What happens when accessing `let` before declaration?",
+    "options": ["undefined", "null", "ReferenceError", "NaN"],
+    "ans": 2
+  },
+  {
+    "qst": "What happens when accessing `var` before declaration?",
+    "options": ["undefined", "null", "ReferenceError", "TypeError"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the temporal dead zone?",
+    "options": [
+      "Time before `let` or `const` can be accessed",
+      "A Promise queue",
+      "A garbage collection step",
+      "A browser cache state"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a closure?",
+    "options": [
+      "A function with access to outer lexical scope",
+      "A frozen object",
+      "A private class field",
+      "A DOM event"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is lexical scope?",
+    "options": [
+      "Scope based on where code is written",
+      "Scope based on where code is called",
+      "Scope based on object keys",
+      "Scope based on HTTP request"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is hoisting?",
+    "options": [
+      "Declarations are conceptually moved to top of scope",
+      "Values are copied to global scope",
+      "Functions run before parsing",
+      "Variables become constants"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which declaration is function-scoped?",
+    "options": ["var", "let", "const", "class"],
+    "ans": 0
+  },
+  {
+    "qst": "Which declarations are block-scoped?",
+    "options": ["var only", "let and const", "function only", "this only"],
+    "ans": 1
+  },
+  {
+    "qst": "What is shadowing?",
+    "options": [
+      "Inner variable has same name as outer variable",
+      "Deleting a variable",
+      "Copying an object",
+      "Freezing a variable"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does an IIFE do?",
+    "options": [
+      "Runs immediately after definition",
+      "Runs only after DOM loads",
+      "Runs every second",
+      "Runs only once per import"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a first-class function?",
+    "options": [
+      "A function can be assigned, passed, and returned",
+      "A function must be async",
+      "A function can only be global",
+      "A function cannot be nested"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a higher-order function?",
+    "options": [
+      "A function that takes or returns another function",
+      "A function with many parameters",
+      "A function inside a class",
+      "A function that always returns Promise"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a new function with bound `this`?",
+    "options": ["call()", "apply()", "bind()", "map()"],
+    "ans": 2
+  },
+  {
+    "qst": "Which method calls a function with array-like arguments?",
+    "options": ["call()", "apply()", "bind()", "reduce()"],
+    "ans": 1
+  },
+  {
+    "qst": "Which method calls a function with comma-separated arguments?",
+    "options": ["call()", "apply()", "bind()", "filter()"],
+    "ans": 0
+  },
+  {
+    "qst": "What does an arrow function do with `this`?",
+    "options": [
+      "Creates its own this",
+      "Uses lexical this",
+      "Always binds window",
+      "Always binds undefined"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Can arrow functions be used as constructors?",
+    "options": ["Yes", "No", "Only with class", "Only in strict mode"],
+    "ans": 1
+  },
+  {
+    "qst": "Do arrow functions have their own `arguments` object?",
+    "options": ["Yes", "No", "Only async arrows", "Only in Node.js"],
+    "ans": 1
+  },
+  {
+    "qst": "What is a pure function?",
+    "options": [
+      "Same input gives same output with no side effects",
+      "A function with no parameters",
+      "A function that mutates input",
+      "A function that returns Promise"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a side effect?",
+    "options": [
+      "Changing something outside the function scope",
+      "Returning a value",
+      "Creating a local variable",
+      "Using Math.max"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does a function return by default?",
+    "options": ["null", "undefined", "false", "0"],
+    "ans": 1
+  },
+  {
+    "qst": "What are rest parameters?",
+    "options": [
+      "Collect remaining arguments into an array",
+      "Expand an array into arguments",
+      "Freeze function arguments",
+      "Delete extra arguments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does spread syntax do in a function call?",
+    "options": [
+      "Expands iterable into arguments",
+      "Collects args into array",
+      "Binds this",
+      "Creates closure"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is recursion?",
+    "options": [
+      "A function calling itself",
+      "A function returning object",
+      "A loop using map",
+      "An async callback"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What must recursion have to avoid infinite calls?",
+    "options": ["Base case", "Prototype", "Promise", "Class"],
+    "ans": 0
+  },
+  {
+    "qst": "What is currying?",
+    "options": [
+      "Transforming multi-arg function into nested single-arg functions",
+      "Caching function result",
+      "Binding only this",
+      "Deleting function args"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is memoization?",
+    "options": [
+      "Caching function results",
+      "Deleting unused functions",
+      "Turning sync code async",
+      "Hoisting functions"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is callback hell?",
+    "options": [
+      "Deeply nested callbacks that are hard to manage",
+      "A syntax error",
+      "An infinite loop",
+      "A browser API"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which statement about `class` in JavaScript is correct?",
+    "options": [
+      "Classes are not functions",
+      "Classes are syntactic sugar over prototypes",
+      "Classes support multiple inheritance",
+      "Classes are immutable"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is a prototype?",
+    "options": [
+      "Object from which other objects inherit properties",
+      "A JSON format",
+      "A browser event",
+      "A module file"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the prototype chain?",
+    "options": [
+      "Chain used to find inherited properties",
+      "Array method chain",
+      "Promise queue",
+      "DOM tree only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Object.create(proto)` do?",
+    "options": [
+      "Creates object with given prototype",
+      "Deep clones object",
+      "Freezes object",
+      "Creates class"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `instanceof` check?",
+    "options": [
+      "Whether prototype appears in object's prototype chain",
+      "Only object shape",
+      "Only own properties",
+      "Only constructor name"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Object.keys(obj)` return?",
+    "options": [
+      "Own enumerable string keys",
+      "All inherited keys",
+      "Symbol keys only",
+      "Values only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Object.values(obj)` return?",
+    "options": [
+      "Own enumerable values",
+      "All inherited values",
+      "Keys only",
+      "Descriptors only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Object.entries(obj)` return?",
+    "options": [
+      "Array of key-value pairs",
+      "Only keys",
+      "Only values",
+      "Prototype chain"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Is `Object.assign` a deep copy?",
+    "options": [
+      "Yes",
+      "No, it is shallow",
+      "Only for arrays",
+      "Only for primitives"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does object spread `{...obj}` create?",
+    "options": [
+      "Shallow copy of enumerable own properties",
+      "Deep copy",
+      "Prototype clone",
+      "Frozen clone"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Object.freeze(obj)` do?",
+    "options": [
+      "Prevents adding/removing/changing own properties shallowly",
+      "Deep freezes all nested objects",
+      "Deletes object",
+      "Makes object iterable"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Object.seal(obj)` do?",
+    "options": [
+      "Prevents adding/removing properties but allows changing writable values",
+      "Deep freezes object",
+      "Deletes prototype",
+      "Converts object to JSON"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a getter?",
+    "options": [
+      "Function that runs when property is read",
+      "Function that runs when property is deleted",
+      "A Promise callback",
+      "A static class only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a setter?",
+    "options": [
+      "Function that runs when property is assigned",
+      "Function that runs on property read",
+      "A JSON parser",
+      "A class constructor"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `super()` do in a derived class constructor?",
+    "options": [
+      "Initializes parent class before using this",
+      "Freezes the object",
+      "Creates static method",
+      "Deletes prototype"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What are static class methods?",
+    "options": [
+      "Methods called on the class itself",
+      "Methods called only on instances",
+      "Private methods only",
+      "Async methods only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What are private class fields?",
+    "options": [
+      "Fields declared with #",
+      "Fields declared with _",
+      "Fields declared with private keyword only",
+      "Frozen fields"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Does JavaScript support classical multiple inheritance with classes?",
+    "options": ["Yes", "No", "Only in TypeScript", "Only with static methods"],
+    "ans": 1
+  },
+  {
+    "qst": "What is composition?",
+    "options": [
+      "Building behavior by combining smaller parts",
+      "Only extending a parent class",
+      "Deleting prototype",
+      "Using global variables"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is method overriding?",
+    "options": [
+      "Child class defines method with same name as parent",
+      "Deleting a method",
+      "Copying an object",
+      "Making method static"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Are class declarations callable before declaration?",
+    "options": [
+      "Yes",
+      "No, they are in temporal dead zone",
+      "Only in Node",
+      "Only static classes"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `map()` return?",
+    "options": ["New array", "Original array", "Single value", "Boolean"],
+    "ans": 0
+  },
+  {
+    "qst": "Does `map()` mutate original array?",
+    "options": ["Yes", "No", "Only for objects", "Only in strict mode"],
+    "ans": 1
+  },
+  {
+    "qst": "What does `filter()` return?",
+    "options": [
+      "New array of passing items",
+      "First matching item",
+      "Boolean",
+      "Original array always"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `find()` return?",
+    "options": [
+      "First matching element",
+      "All matching elements",
+      "Index only",
+      "Boolean only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `findIndex()` return if no item matches?",
+    "options": ["-1", "null", "undefined", "0"],
+    "ans": 0
+  },
+  {
+    "qst": "What does `some()` return?",
+    "options": [
+      "true if at least one item passes",
+      "true only if all pass",
+      "New array",
+      "First item"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `every()` return?",
+    "options": [
+      "true if all items pass",
+      "true if one item passes",
+      "New array",
+      "Last item"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `reduce()` commonly do?",
+    "options": [
+      "Accumulates array into a single value",
+      "Filters items",
+      "Sorts array",
+      "Reverses array"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What happens if `reduce()` has no initial value on an empty array?",
+    "options": [
+      "Returns undefined",
+      "Throws TypeError",
+      "Returns null",
+      "Returns 0"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method mutates the array?",
+    "options": ["map()", "filter()", "sort()", "slice()"],
+    "ans": 2
+  },
+  {
+    "qst": "Which array method does not mutate the array?",
+    "options": ["push()", "pop()", "splice()", "slice()"],
+    "ans": 3
+  },
+  {
+    "qst": "What does `splice()` do?",
+    "options": [
+      "Adds/removes items and mutates array",
+      "Returns shallow copy only",
+      "Sorts array",
+      "Joins array"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `slice()` do?",
+    "options": [
+      "Returns shallow copy portion",
+      "Mutates array",
+      "Deletes original items",
+      "Sorts array"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `push()` return?",
+    "options": ["New length", "Added item", "Original array", "undefined"],
+    "ans": 0
+  },
+  {
+    "qst": "What does `pop()` return?",
+    "options": ["Removed last item", "New length", "First item", "Array copy"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the default behavior of `sort()`?",
+    "options": [
+      "Sorts as strings",
+      "Sorts numbers ascending",
+      "Sorts numbers descending",
+      "Random order"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "How should numbers be sorted ascending?",
+    "options": [
+      "arr.sort((a,b)=>a-b)",
+      "arr.sort()",
+      "arr.sort((a,b)=>a+b)",
+      "arr.sort((a,b)=>b-a)"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Can `includes()` find `NaN`?",
+    "options": ["Yes", "No", "Only with callback", "Only in strict mode"],
+    "ans": 0
+  },
+  {
+    "qst": "Can `indexOf()` find `NaN`?",
+    "options": ["Yes", "No", "Only in Node", "Only with Object.is"],
+    "ans": 1
+  },
+  {
+    "qst": "What is an iterable?",
+    "options": [
+      "Object implementing Symbol.iterator",
+      "Any object",
+      "Only array",
+      "Only string"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `for...of` iterate over?",
+    "options": [
+      "Iterable values",
+      "Object keys only",
+      "Prototype chain",
+      "Descriptors"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `for...in` iterate over?",
+    "options": [
+      "Enumerable property keys",
+      "Iterable values only",
+      "Array values only",
+      "Symbols only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Set` store?",
+    "options": [
+      "Unique values",
+      "Key-value pairs",
+      "Only strings",
+      "Only objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Map` store?",
+    "options": [
+      "Key-value pairs",
+      "Unique values only",
+      "Only string keys",
+      "Only arrays"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a main difference between `Map` and object?",
+    "options": [
+      "Map keys can be any value",
+      "Map only stores strings",
+      "Object is always faster",
+      "Map cannot be iterated"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What must a `WeakMap` key be?",
+    "options": [
+      "Object or non-registered symbol",
+      "String only",
+      "Number only",
+      "Any primitive"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Can `WeakMap` be iterated?",
+    "options": ["Yes", "No", "Only keys", "Only values"],
+    "ans": 1
+  },
+  {
+    "qst": "What is a Promise?",
+    "options": [
+      "Object representing eventual async completion/failure",
+      "Thread",
+      "Loop",
+      "Class only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What are Promise states?",
+    "options": [
+      "pending, fulfilled, rejected",
+      "start, stop, pause",
+      "open, closed",
+      "success, error only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `.then()` return?",
+    "options": [
+      "A new Promise",
+      "Original value always",
+      "undefined",
+      "Callback result only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `.catch()` handle?",
+    "options": [
+      "Rejected Promise or thrown error in chain",
+      "Only syntax errors",
+      "Only HTTP errors",
+      "Only null values"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `.finally()` do?",
+    "options": [
+      "Runs after Promise settles",
+      "Runs only on success",
+      "Runs only on failure",
+      "Cancels Promise"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Promise.all()` do?",
+    "options": [
+      "Resolves when all resolve, rejects on first rejection",
+      "Resolves on first success",
+      "Always returns all outcomes",
+      "Runs sequentially"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Promise.allSettled()` do?",
+    "options": [
+      "Waits for all and returns statuses",
+      "Rejects on first rejection",
+      "Resolves on first fulfillment",
+      "Cancels rejected promises"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Promise.race()` do?",
+    "options": [
+      "Settles with first settled Promise",
+      "Waits for all",
+      "Only first fulfilled",
+      "Only first rejected"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Promise.any()` do?",
+    "options": [
+      "Fulfills with first fulfilled Promise",
+      "Settles with first settled Promise",
+      "Waits for all fulfilled",
+      "Rejects on first rejection"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `async` function always return?",
+    "options": ["Promise", "Raw value", "Callback", "Iterator"],
+    "ans": 0
+  },
+  {
+    "qst": "What does `await` do?",
+    "options": [
+      "Pauses async function until Promise settles",
+      "Blocks entire JS thread always",
+      "Creates Promise only",
+      "Cancels Promise"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "How do you handle errors in async/await?",
+    "options": ["try/catch", "for loop only", "JSON.parse", "Object.assign"],
+    "ans": 0
+  },
+  {
+    "qst": "What is the event loop?",
+    "options": [
+      "Mechanism coordinating call stack and task queues",
+      "Array method",
+      "DOM node",
+      "Promise class"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which runs first after current stack: microtask or macrotask?",
+    "options": ["Microtask", "Macrotask", "Random", "Neither"],
+    "ans": 0
+  },
+  {
+    "qst": "Which is usually a microtask?",
+    "options": [
+      "Promise.then",
+      "setTimeout",
+      "setInterval",
+      "requestAnimationFrame"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which is usually a macrotask?",
+    "options": [
+      "setTimeout",
+      "Promise.then",
+      "queueMicrotask",
+      "MutationObserver"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Does `setTimeout(fn, 0)` run immediately?",
+    "options": [
+      "No, after current stack and microtasks",
+      "Yes, before current code",
+      "Always before promises",
+      "Only in Node"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `AbortController` help with?",
+    "options": [
+      "Canceling abortable async operations like fetch",
+      "Stopping JS engine",
+      "Deleting promises",
+      "Freezing requests"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Does fetch reject on HTTP 404 automatically?",
+    "options": [
+      "No, check response.ok",
+      "Yes always",
+      "Only in Chrome",
+      "Only for JSON"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `response.json()` return?",
+    "options": [
+      "Promise resolving parsed JSON",
+      "Raw object immediately",
+      "String",
+      "Buffer"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is debouncing?",
+    "options": [
+      "Delaying execution until calls stop",
+      "Running function every interval",
+      "Caching result",
+      "Parallel execution"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is throttling?",
+    "options": [
+      "Limiting execution to once per time period",
+      "Running after calls stop only",
+      "Canceling Promise",
+      "Blocking event loop"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a generator function?",
+    "options": [
+      "Function declared with function*",
+      "Async function only",
+      "Class constructor",
+      "Object literal"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `yield` do?",
+    "options": [
+      "Pauses generator and returns value",
+      "Returns final value only",
+      "Throws error",
+      "Binds this"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is backpressure?",
+    "options": [
+      "Producer sends data faster than consumer handles",
+      "Function recursion",
+      "Object cloning",
+      "Browser cache"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the DOM?",
+    "options": [
+      "Tree representation of HTML document",
+      "Database object model",
+      "JavaScript compiler",
+      "Network protocol"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method selects first matching element?",
+    "options": [
+      "document.querySelector()",
+      "document.querySelectorAll()",
+      "getElementsByClassName()",
+      "createElement()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is event bubbling?",
+    "options": [
+      "Event moves from target up to ancestors",
+      "Event moves root down to target",
+      "Event is canceled",
+      "Event runs once"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is event delegation?",
+    "options": [
+      "Handling child events from parent listener",
+      "Adding listener to every child only",
+      "Removing listeners",
+      "Blocking events"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `preventDefault()` do?",
+    "options": [
+      "Prevents default browser action",
+      "Stops all propagation only",
+      "Deletes event",
+      "Creates event"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `stopPropagation()` do?",
+    "options": [
+      "Stops event propagation",
+      "Prevents default action",
+      "Deletes event",
+      "Creates event"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is `localStorage`?",
+    "options": [
+      "String key-value storage without automatic expiry",
+      "Object storage directly",
+      "Session-only data",
+      "HTTP-only cookies"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Can JavaScript read HttpOnly cookies?",
+    "options": ["Yes", "No", "Only in HTTPS", "Only with fetch"],
+    "ans": 1
+  },
+  {
+    "qst": "What is CORS?",
+    "options": [
+      "Browser security rule for cross-origin requests",
+      "Database cache",
+      "CSS compiler",
+      "Node package"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Who enforces CORS?",
+    "options": ["Browser", "Server only", "Database", "DNS"],
+    "ans": 0
+  },
+  {
+    "qst": "What is XSS?",
+    "options": [
+      "Injecting malicious script into pages",
+      "Cross-site request forgery",
+      "Database injection",
+      "Network timeout"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What helps prevent XSS?",
+    "options": [
+      "Escaping output and avoiding unsafe HTML injection",
+      "Using GET only",
+      "Turning off HTTPS",
+      "Using var"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is CSRF?",
+    "options": [
+      "Tricking browser into sending authenticated request",
+      "Injecting scripts",
+      "Breaking JSON",
+      "Memory leak"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is safer for inserting plain text into DOM?",
+    "options": ["textContent", "innerHTML", "document.write", "eval"],
+    "ans": 0
+  },
+  {
+    "qst": "What is a Service Worker?",
+    "options": [
+      "Background script that can intercept network requests",
+      "DOM element",
+      "CSS worker",
+      "Database table"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Can Service Workers access DOM directly?",
+    "options": ["Yes", "No", "Only in Chrome", "Only in HTTP"],
+    "ans": 1
+  },
+  {
+    "qst": "What is IndexedDB?",
+    "options": [
+      "Browser database for structured data",
+      "Cookie type",
+      "CSS storage",
+      "Memory stack"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is WebSocket?",
+    "options": [
+      "Persistent bidirectional connection",
+      "One-way server event only",
+      "File format",
+      "CSS API"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is SSE?",
+    "options": [
+      "Server-to-client event stream over HTTP",
+      "Bidirectional socket",
+      "Database engine",
+      "Encryption algorithm"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is an ES module?",
+    "options": [
+      "JavaScript module using import/export",
+      "CommonJS only",
+      "Global script only",
+      "JSON file only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Are ES module imports live bindings?",
+    "options": ["Yes", "No", "Only default imports", "Only Node imports"],
+    "ans": 0
+  },
+  {
+    "qst": "What does dynamic `import()` return?",
+    "options": ["Promise", "Module directly", "String", "Function only"],
+    "ans": 0
+  },
+  {
+    "qst": "What is tree shaking?",
+    "options": [
+      "Removing unused code during bundling",
+      "Sorting object keys",
+      "Clearing memory",
+      "Minifying variable names only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is transpilation?",
+    "options": [
+      "Converting newer syntax to compatible syntax",
+      "Minifying images",
+      "Running code",
+      "Deploying server"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a polyfill?",
+    "options": [
+      "Code that adds missing runtime features",
+      "Syntax converter only",
+      "CSS reset",
+      "Testing library"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is Node.js?",
+    "options": [
+      "JavaScript runtime outside browser",
+      "JavaScript framework",
+      "Database",
+      "Browser"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which Node module is used for file system?",
+    "options": ["fs", "path", "http", "os"],
+    "ans": 0
+  },
+  {
+    "qst": "Which Node module helps with file paths?",
+    "options": ["path", "fs", "url", "crypto"],
+    "ans": 0
+  },
+  {
+    "qst": "What is a Buffer in Node.js?",
+    "options": [
+      "Raw binary data container",
+      "DOM storage",
+      "Promise cache",
+      "CSS object"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why prefer `Buffer.alloc()` over unsafe allocation?",
+    "options": [
+      "It initializes memory safely",
+      "It is always smaller",
+      "It creates strings only",
+      "It disables GC"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `process.env` contain?",
+    "options": [
+      "Environment variables",
+      "HTTP headers only",
+      "CLI arguments only",
+      "Package dependencies"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `process.argv` contain?",
+    "options": [
+      "Command line arguments",
+      "Environment variables",
+      "HTTP request body",
+      "Node version only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is middleware?",
+    "options": [
+      "Function that runs during request-response cycle",
+      "Database schema",
+      "CSS function",
+      "Promise state"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a stream in Node.js?",
+    "options": [
+      "Abstraction for reading/writing data chunks",
+      "Array method",
+      "Promise queue",
+      "Class inheritance only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why use streams?",
+    "options": [
+      "Handle large data without loading all into memory",
+      "Make code synchronous",
+      "Avoid callbacks",
+      "Disable backpressure"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is EventEmitter?",
+    "options": [
+      "Pattern for emitting/listening to events",
+      "DOM element",
+      "Promise helper",
+      "Array method"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is JWT?",
+    "options": [
+      "Signed token containing claims",
+      "Database session only",
+      "Encryption algorithm only",
+      "Cookie standard"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Should sensitive secrets be stored in JWT payload?",
+    "options": [
+      "No, payload is usually readable",
+      "Yes always",
+      "Only passwords",
+      "Only in access tokens"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is rate limiting?",
+    "options": [
+      "Limiting requests over time",
+      "Increasing CPU",
+      "Sorting logs",
+      "Caching static files"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is garbage collection?",
+    "options": [
+      "Automatic cleanup for unreachable objects",
+      "Manual delete of all variables",
+      "Array sorting",
+      "Promise cancellation"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a memory leak?",
+    "options": [
+      "Memory retained when no longer needed",
+      "Syntax error",
+      "Slow network",
+      "Promise rejection"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Common cause of memory leak in browser apps?",
+    "options": [
+      "Unremoved event listeners or timers",
+      "Using const",
+      "Using strict equality",
+      "Using map"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is optional chaining `?.` used for?",
+    "options": [
+      "Safely accessing nested properties",
+      "Creating private fields",
+      "Converting to boolean",
+      "Awaiting promises"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is nullish coalescing `??` used for?",
+    "options": [
+      "Fallback only for null or undefined",
+      "Fallback for all falsy values",
+      "Strict equality",
+      "Object cloning"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Difference between `||` and `??`?",
+    "options": [
+      "|| uses any falsy, ?? uses null/undefined only",
+      "They are identical",
+      "?? uses any falsy",
+      "|| only uses null"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is BigInt?",
+    "options": [
+      "Primitive for large integers",
+      "Large float",
+      "Object wrapper only",
+      "Array type"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Can BigInt and Number be mixed directly in arithmetic?",
+    "options": ["Yes", "No, TypeError", "Only addition", "Only subtraction"],
+    "ans": 1
+  },
+  {
+    "qst": "What is Symbol?",
+    "options": [
+      "Unique primitive often used as property key",
+      "String alias",
+      "Number wrapper",
+      "Private class only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is strict mode?",
+    "options": [
+      "Mode with stricter parsing and errors",
+      "Async-only mode",
+      "Class-only mode",
+      "Browser-only mode"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "In strict mode, assigning undeclared variable causes what?",
+    "options": ["ReferenceError", "Creates global", "undefined", "null"],
+    "ans": 0
+  },
+  {
+    "qst": "What is `globalThis`?",
+    "options": [
+      "Standard reference to global object",
+      "Only browser window",
+      "Only Node global",
+      "Class instance"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why avoid `eval`?",
+    "options": [
+      "Security and optimization problems",
+      "It cannot run code",
+      "It only works in Node",
+      "It disables strings"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is immutability?",
+    "options": [
+      "Not changing existing data, creating new data instead",
+      "Deleting data",
+      "Freezing all memory always",
+      "Using var only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is shallow copy?",
+    "options": [
+      "Copies top-level references only",
+      "Copies all nested objects deeply",
+      "Copies prototype only",
+      "Copies methods only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is deep copy?",
+    "options": [
+      "Copies nested structures too",
+      "Copies only top-level",
+      "Copies prototype only",
+      "Moves object"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is `structuredClone()` used for?",
+    "options": [
+      "Deep cloning supported values",
+      "JSON parsing only",
+      "Freezing object",
+      "Creating prototypes"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What happens with circular object in JSON.stringify?",
+    "options": [
+      "Throws TypeError",
+      "Returns null",
+      "Skips circular value always",
+      "Creates empty object"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a Proxy?",
+    "options": [
+      "Object that intercepts operations on target",
+      "Deep clone method",
+      "Promise wrapper only",
+      "Class private field"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is prototype pollution?",
+    "options": [
+      "Injecting properties into object prototypes",
+      "Memory overflow",
+      "Event bubbling",
+      "CSS leak"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is unit testing?",
+    "options": [
+      "Testing small isolated pieces of code",
+      "Testing full app only",
+      "Production monitoring",
+      "Manual QA only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is integration testing?",
+    "options": [
+      "Testing multiple parts working together",
+      "Testing one function only",
+      "CSS testing only",
+      "Package install only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is end-to-end testing?",
+    "options": [
+      "Testing user flow through whole system",
+      "Testing a pure function",
+      "Testing object prototype",
+      "Linting"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is mocking in tests?",
+    "options": [
+      "Replacing dependency with fake controlled one",
+      "Deleting tests",
+      "Running production API",
+      "Minifying code"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is TypeScript mainly used for?",
+    "options": [
+      "Static type checking for JavaScript",
+      "Replacing browser",
+      "Database only",
+      "CSS compiler"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is `any` in TypeScript?",
+    "options": [
+      "Disables type checking for a value",
+      "Unknown safe type",
+      "Never type",
+      "Void type"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why prefer `unknown` over `any`?",
+    "options": [
+      "Forces type checking before use",
+      "It disables all checks",
+      "It is faster",
+      "It means null"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `never` represent?",
+    "options": [
+      "Value that never occurs",
+      "Any value",
+      "Null value",
+      "Object only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a union type?",
+    "options": [
+      "Value can be one of several types",
+      "Object merge",
+      "Array join",
+      "Class inheritance"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a generic type?",
+    "options": [
+      "Reusable type with type parameter",
+      "Any type only",
+      "Runtime object",
+      "Private class"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why validate API input at runtime even with TypeScript?",
+    "options": [
+      "External data can be invalid at runtime",
+      "TypeScript validates HTTP automatically",
+      "Types are sent over network",
+      "Interfaces exist at runtime"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is idempotency?",
+    "options": [
+      "Same operation repeated has same effect",
+      "Operation always fails",
+      "Operation works only once",
+      "Operation is async"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is idempotency important in APIs?",
+    "options": [
+      "Safe retries without duplicate side effects",
+      "Makes API public",
+      "Avoids authentication",
+      "Removes database"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does HTTP 400 mean?",
+    "options": ["Bad request", "Unauthorized", "Forbidden", "Server error"],
+    "ans": 0
+  },
+  {
+    "qst": "What does HTTP 401 mean?",
+    "options": [
+      "Unauthorized/authentication required",
+      "Forbidden",
+      "Not found",
+      "Conflict"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does HTTP 403 mean?",
+    "options": ["Forbidden", "Unauthorized only", "Bad request", "Created"],
+    "ans": 0
+  },
+  {
+    "qst": "What does HTTP 404 mean?",
+    "options": ["Not found", "Bad request", "Server error", "Unauthorized"],
+    "ans": 0
+  },
+  {
+    "qst": "What does HTTP 409 mean?",
+    "options": ["Conflict", "Unauthorized", "Not found", "No content"],
+    "ans": 0
+  },
+  {
+    "qst": "What does HTTP 500 mean?",
+    "options": ["Internal server error", "Bad request", "Created", "Forbidden"],
+    "ans": 0
+  },
+  {
+    "qst": "What is cursor pagination?",
+    "options": [
+      "Using cursor token to fetch next results",
+      "Using page number only",
+      "Using array index only",
+      "Using offset always"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is caching?",
+    "options": [
+      "Storing data for faster future access",
+      "Deleting data",
+      "Encrypting data",
+      "Testing data"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is cache invalidation?",
+    "options": [
+      "Removing/updating stale cached data",
+      "Adding logs",
+      "Sorting cache",
+      "Encrypting cache"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is optimistic UI update?",
+    "options": [
+      "Update UI before server confirms, rollback on failure",
+      "Wait for server always",
+      "Disable UI",
+      "Server renders only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is a race condition?",
+    "options": [
+      "Outcome depends on timing of operations",
+      "Syntax error",
+      "Array loop",
+      "CSS conflict only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is early return pattern?",
+    "options": [
+      "Return early to reduce nesting",
+      "Return only at end",
+      "Never return",
+      "Return promise always"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is dependency injection?",
+    "options": [
+      "Passing dependencies from outside",
+      "Creating all dependencies inside",
+      "Deleting dependencies",
+      "Importing CSS"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is Big O notation?",
+    "options": [
+      "Describes algorithm growth with input size",
+      "JavaScript syntax",
+      "HTTP status",
+      "Memory address"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is O(1)?",
+    "options": [
+      "Constant time",
+      "Linear time",
+      "Quadratic time",
+      "Logarithmic time"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is O(n)?",
+    "options": [
+      "Linear time",
+      "Constant time",
+      "Quadratic time",
+      "Exponential time"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What data structure gives average O(1) lookup by key?",
+    "options": [
+      "Map/Object hash table",
+      "Array search",
+      "Linked list search",
+      "Nested loop"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `closure` in JavaScript/web development?",
+    "options": [
+      "keeps access to variables from its outer lexical scope",
+      "copies all variables deeply",
+      "runs only once",
+      "removes global variables"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `closure` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with keeps access to variables from its outer lexical scope",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `hoisting` in JavaScript/web development?",
+    "options": [
+      "makes declarations available conceptually before their line",
+      "moves runtime values to the top",
+      "turns let into var",
+      "runs code before parsing"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `hoisting` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with makes declarations available conceptually before their line",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `temporal dead zone` in JavaScript/web development?",
+    "options": [
+      "prevents accessing let/const before initialization",
+      "stores async callbacks",
+      "clears unused memory",
+      "creates private fields"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `temporal dead zone` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with prevents accessing let/const before initialization",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `prototype chain` in JavaScript/web development?",
+    "options": [
+      "is used to look up inherited properties",
+      "is used to sort arrays",
+      "is the Promise queue",
+      "is the DOM tree"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `prototype chain` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is used to look up inherited properties",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `event loop` in JavaScript/web development?",
+    "options": [
+      "coordinates the call stack with task queues",
+      "creates new CPU threads for each function",
+      "deep clones objects",
+      "parses JSON"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `event loop` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with coordinates the call stack with task queues",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `microtask queue` in JavaScript/web development?",
+    "options": [
+      "runs Promise callbacks before macrotasks",
+      "runs setTimeout before Promise",
+      "stores DOM nodes",
+      "stores CSS rules"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `microtask queue` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with runs promise callbacks before macrotasks",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `macrotask queue` in JavaScript/web development?",
+    "options": [
+      "contains tasks like setTimeout callbacks",
+      "always runs before microtasks",
+      "stores imported modules",
+      "stores object keys"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `macrotask queue` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with contains tasks like settimeout callbacks",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `memoization` in JavaScript/web development?",
+    "options": [
+      "caches results for repeated inputs",
+      "deletes function state",
+      "makes every function async",
+      "freezes all objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `memoization` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with caches results for repeated inputs",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `debouncing` in JavaScript/web development?",
+    "options": [
+      "waits until calls stop before running",
+      "runs every call immediately",
+      "runs exactly once per app",
+      "blocks the event loop"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `debouncing` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with waits until calls stop before running",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `throttling` in JavaScript/web development?",
+    "options": [
+      "limits how often a function can run",
+      "runs only after all calls stop",
+      "cancels all Promises",
+      "deep clones input"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `throttling` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with limits how often a function can run",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `immutability` in JavaScript/web development?",
+    "options": [
+      "avoids changing existing data directly",
+      "requires using var",
+      "means data is always frozen deeply",
+      "means objects cannot exist"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `immutability` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with avoids changing existing data directly",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `shallow copy` in JavaScript/web development?",
+    "options": [
+      "copies only the first level",
+      "copies every nested object",
+      "copies only prototype",
+      "moves object ownership"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `shallow copy` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with copies only the first level",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `deep copy` in JavaScript/web development?",
+    "options": [
+      "copies nested values too",
+      "copies only references",
+      "copies only keys",
+      "freezes the object"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `deep copy` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with copies nested values too",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `garbage collection` in JavaScript/web development?",
+    "options": [
+      "removes unreachable objects automatically",
+      "requires manual delete for every variable",
+      "sorts memory by size",
+      "runs only on arrays"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `garbage collection` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with removes unreachable objects automatically",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `memory leak` in JavaScript/web development?",
+    "options": [
+      "keeps references to data no longer needed",
+      "means a syntax error",
+      "means a 404 response",
+      "means a Promise resolved"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `memory leak` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with keeps references to data no longer needed",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `event delegation` in JavaScript/web development?",
+    "options": [
+      "uses parent listener to handle child events",
+      "adds one listener to every child",
+      "stops all browser events",
+      "removes bubbling"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `event delegation` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with uses parent listener to handle child events",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `CORS` in JavaScript/web development?",
+    "options": [
+      "is enforced by browsers for cross-origin requests",
+      "is a server database rule",
+      "encrypts all requests",
+      "prevents curl requests"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `CORS` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is enforced by browsers for cross-origin requests",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `XSS` in JavaScript/web development?",
+    "options": [
+      "happens when unsafe script is injected into a page",
+      "is a database transaction issue",
+      "is a cache miss",
+      "is a CSS layout bug"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `XSS` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with happens when unsafe script is injected into a page",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `CSRF` in JavaScript/web development?",
+    "options": [
+      "abuses browser-authenticated requests from another site",
+      "injects JavaScript into a page",
+      "breaks object prototypes",
+      "creates memory leaks"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `CSRF` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with abuses browser-authenticated requests from another site",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `rate limiting` in JavaScript/web development?",
+    "options": [
+      "limits requests within a time window",
+      "increases request speed",
+      "removes authentication",
+      "compresses responses"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `rate limiting` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with limits requests within a time window",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `idempotency` in JavaScript/web development?",
+    "options": [
+      "makes repeated same operation safe",
+      "makes operation run faster",
+      "requires WebSocket",
+      "means operation can run only once"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `idempotency` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with makes repeated same operation safe",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `streaming` in JavaScript/web development?",
+    "options": [
+      "processes data in chunks",
+      "loads all data into memory first",
+      "only works with arrays",
+      "disables backpressure"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `streaming` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with processes data in chunks",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `backpressure` in JavaScript/web development?",
+    "options": [
+      "signals producer to slow down when consumer is overloaded",
+      "forces producer to send faster",
+      "turns sync code async",
+      "removes errors"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `backpressure` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with signals producer to slow down when consumer is overloaded",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `worker thread` in JavaScript/web development?",
+    "options": [
+      "runs CPU-heavy JS away from main Node thread",
+      "is a browser DOM event",
+      "is a CSS worker",
+      "is a Promise callback"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `worker thread` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with runs cpu-heavy js away from main node thread",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Web Worker` in JavaScript/web development?",
+    "options": [
+      "runs JavaScript off the browser main thread",
+      "directly changes DOM",
+      "is a database worker",
+      "is a CSS parser"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Web Worker` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with runs javascript off the browser main thread",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Service Worker` in JavaScript/web development?",
+    "options": [
+      "can intercept requests and support offline caching",
+      "can directly access DOM",
+      "is only a Node feature",
+      "replaces the JS engine"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Service Worker` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with can intercept requests and support offline caching",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `WebSocket` in JavaScript/web development?",
+    "options": [
+      "keeps a bidirectional connection open",
+      "is one-way only",
+      "is a CSS protocol",
+      "only sends emails"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `WebSocket` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with keeps a bidirectional connection open",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `SSE` in JavaScript/web development?",
+    "options": [
+      "streams server-to-client events over HTTP",
+      "is bidirectional binary communication",
+      "requires WebRTC",
+      "is a database stream"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `SSE` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with streams server-to-client events over http",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `JWT` in JavaScript/web development?",
+    "options": [
+      "is signed but not encrypted by default",
+      "is always encrypted",
+      "stores secrets safely in payload",
+      "cannot expire"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `JWT` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is signed but not encrypted by default",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `OAuth` in JavaScript/web development?",
+    "options": [
+      "is mainly delegated authorization",
+      "is password hashing",
+      "is CSS authentication",
+      "is database replication"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `OAuth` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is mainly delegated authorization",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `OpenID Connect` in JavaScript/web development?",
+    "options": [
+      "adds authentication on top of OAuth 2.0",
+      "replaces HTTPS",
+      "is only a database protocol",
+      "is a bundler"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `OpenID Connect` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with adds authentication on top of oauth 2.0",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `SQL injection` in JavaScript/web development?",
+    "options": [
+      "happens when unsafe input changes query meaning",
+      "is caused by CSS",
+      "only happens in frontend",
+      "is fixed by localStorage"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `SQL injection` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with happens when unsafe input changes query meaning",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `NoSQL injection` in JavaScript/web development?",
+    "options": [
+      "happens when unsafe input changes query object behavior",
+      "is only a CSS problem",
+      "cannot happen in JavaScript",
+      "is fixed by eval"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `NoSQL injection` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with happens when unsafe input changes query object behavior",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `runtime validation` in JavaScript/web development?",
+    "options": [
+      "checks real data while the app is running",
+      "only checks TypeScript types",
+      "runs only in editor",
+      "is same as formatting"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `runtime validation` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with checks real data while the app is running",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `static type checking` in JavaScript/web development?",
+    "options": [
+      "catches type issues before runtime",
+      "validates external API data automatically",
+      "encrypts values",
+      "runs only in browser"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `static type checking` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with catches type issues before runtime",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `tree shaking` in JavaScript/web development?",
+    "options": [
+      "removes unused code from bundles",
+      "sorts object keys",
+      "caches API data",
+      "deletes node_modules"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `tree shaking` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with removes unused code from bundles",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `code splitting` in JavaScript/web development?",
+    "options": [
+      "splits code into smaller loadable chunks",
+      "splits strings into arrays",
+      "splits database rows",
+      "splits cookies"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `code splitting` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with splits code into smaller loadable chunks",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `polyfill` in JavaScript/web development?",
+    "options": [
+      "adds missing runtime feature support",
+      "only changes syntax at build time",
+      "compresses images",
+      "runs tests"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `polyfill` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with adds missing runtime feature support",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `transpilation` in JavaScript/web development?",
+    "options": [
+      "converts syntax for target environments",
+      "runs code in production",
+      "stores cache",
+      "hashes passwords"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `transpilation` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with converts syntax for target environments",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `source map` in JavaScript/web development?",
+    "options": [
+      "maps compiled/minified code back to source",
+      "maps database tables",
+      "maps object keys",
+      "maps routes only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `source map` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with maps compiled/minified code back to source",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `hot module replacement` in JavaScript/web development?",
+    "options": [
+      "updates modules during development without full reload",
+      "deploys production automatically",
+      "encrypts JS",
+      "clears cache"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `hot module replacement` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with updates modules during development without full reload",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `module side effect` in JavaScript/web development?",
+    "options": [
+      "runs code during import that changes external state",
+      "exports a type only",
+      "is always removed by bundlers",
+      "is a syntax error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `module side effect` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with runs code during import that changes external state",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `circular dependency` in JavaScript/web development?",
+    "options": [
+      "happens when modules import each other",
+      "happens only with arrays",
+      "is always impossible",
+      "is a DOM cycle only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `circular dependency` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with happens when modules import each other",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `structured logging` in JavaScript/web development?",
+    "options": [
+      "logs machine-readable fields like JSON",
+      "only logs plain strings",
+      "removes log levels",
+      "stores logs in CSS"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `structured logging` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with logs machine-readable fields like json",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `correlation id` in JavaScript/web development?",
+    "options": [
+      "connects logs/events for the same request flow",
+      "is a CSS id",
+      "is only a database primary key",
+      "is a JWT password"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `correlation id` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with connects logs/events for the same request flow",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `event loop lag` in JavaScript/web development?",
+    "options": [
+      "means the main JS thread is blocked or delayed",
+      "means CSS loaded late",
+      "means DNS failed",
+      "means Promise resolved early"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `event loop lag` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with means the main js thread is blocked or delayed",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `graceful shutdown` in JavaScript/web development?",
+    "options": [
+      "stops accepting work and closes resources safely",
+      "kills process immediately",
+      "deletes database",
+      "ignores active requests"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `graceful shutdown` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with stops accepting work and closes resources safely",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `open handle` in JavaScript/web development?",
+    "options": [
+      "is an active timer/socket/file keeping Node alive",
+      "is a CSS handle",
+      "is an object key",
+      "is always an error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `open handle` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is an active timer/socket/file keeping node alive",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `cleanup in finally` in JavaScript/web development?",
+    "options": [
+      "runs cleanup after success or failure",
+      "runs only after success",
+      "runs only before try",
+      "cancels all Promises"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `cleanup in finally` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with runs cleanup after success or failure",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `AbortController` in JavaScript/web development?",
+    "options": [
+      "provides a signal to cancel abortable work",
+      "kills the JavaScript process",
+      "deletes the Promise",
+      "encrypts request"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `AbortController` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with provides a signal to cancel abortable work",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `retry with backoff` in JavaScript/web development?",
+    "options": [
+      "waits longer between retry attempts",
+      "retries instantly forever",
+      "removes errors",
+      "makes operation synchronous"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `retry with backoff` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with waits longer between retry attempts",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `jitter` in JavaScript/web development?",
+    "options": [
+      "adds randomness to retry delay",
+      "sorts requests",
+      "removes latency",
+      "encrypts payloads"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `jitter` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with adds randomness to retry delay",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `circuit breaker` in JavaScript/web development?",
+    "options": [
+      "temporarily stops calls to failing dependency",
+      "retries forever",
+      "removes authentication",
+      "creates WebSocket"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `circuit breaker` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with temporarily stops calls to failing dependency",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `dead-letter queue` in JavaScript/web development?",
+    "options": [
+      "stores messages that failed too many times",
+      "stores successful messages only",
+      "is browser localStorage",
+      "is CSS queue"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `dead-letter queue` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with stores messages that failed too many times",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `message queue` in JavaScript/web development?",
+    "options": [
+      "decouples producers and consumers of work",
+      "renders DOM",
+      "validates CSS",
+      "replaces authentication"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `message queue` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with decouples producers and consumers of work",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `event-driven architecture` in JavaScript/web development?",
+    "options": [
+      "services react to events asynchronously",
+      "everything is called synchronously",
+      "only frontend events exist",
+      "CSS drives the app"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `event-driven architecture` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with services react to events asynchronously",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `webhook` in JavaScript/web development?",
+    "options": [
+      "is an HTTP callback sent when an event happens",
+      "is a browser click only",
+      "is a CSS hook",
+      "is a database index"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `webhook` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is an http callback sent when an event happens",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `HMAC` in JavaScript/web development?",
+    "options": [
+      "verifies message authenticity with shared secret",
+      "compresses data",
+      "formats JSON",
+      "sorts arrays"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `HMAC` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with verifies message authenticity with shared secret",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `content security policy` in JavaScript/web development?",
+    "options": [
+      "restricts what scripts/resources can run",
+      "validates database rows",
+      "hashes passwords",
+      "removes CSS"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `content security policy` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with restricts what scripts/resources can run",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `same-origin policy` in JavaScript/web development?",
+    "options": [
+      "restricts cross-origin access in browsers",
+      "allows all websites to read each other",
+      "is a Node-only rule",
+      "is a database rule"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `same-origin policy` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with restricts cross-origin access in browsers",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `HttpOnly cookie` in JavaScript/web development?",
+    "options": [
+      "cannot be read by JavaScript",
+      "cannot be sent to server",
+      "never expires",
+      "is always encrypted"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `HttpOnly cookie` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with cannot be read by javascript",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `SameSite cookie` in JavaScript/web development?",
+    "options": [
+      "helps control cross-site cookie sending",
+      "encrypts cookie value",
+      "makes cookie readable",
+      "stores cookie in localStorage"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `SameSite cookie` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with helps control cross-site cookie sending",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `secure cookie` in JavaScript/web development?",
+    "options": [
+      "is sent only over HTTPS",
+      "is automatically encrypted in database",
+      "cannot expire",
+      "is readable only by server"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `secure cookie` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is sent only over https",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `input validation` in JavaScript/web development?",
+    "options": [
+      "checks input matches expected rules",
+      "encrypts user input",
+      "compresses requests",
+      "renders HTML"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `input validation` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with checks input matches expected rules",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `input sanitization` in JavaScript/web development?",
+    "options": [
+      "cleans or transforms unsafe input",
+      "only checks TypeScript types",
+      "creates JWT",
+      "starts server"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `input sanitization` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with cleans or transforms unsafe input",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `path traversal` in JavaScript/web development?",
+    "options": [
+      "uses paths like ../ to access unintended files",
+      "is a CSS issue",
+      "is Promise recursion",
+      "is JSON parsing"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `path traversal` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with uses paths like ../ to access unintended files",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `SSRF` in JavaScript/web development?",
+    "options": [
+      "tricks server into making unwanted internal requests",
+      "injects CSS",
+      "is only browser CORS",
+      "is array mutation"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `SSRF` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with tricks server into making unwanted internal requests",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `open redirect` in JavaScript/web development?",
+    "options": [
+      "redirects user to attacker-controlled URL",
+      "opens a modal",
+      "routes internally only",
+      "is a 404 page"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `open redirect` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with redirects user to attacker-controlled url",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `clickjacking` in JavaScript/web development?",
+    "options": [
+      "tricks user into clicking hidden/framed UI",
+      "double-clicks a button",
+      "is SQL injection",
+      "is cache miss"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `clickjacking` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with tricks user into clicking hidden/framed ui",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `prototype pollution` in JavaScript/web development?",
+    "options": [
+      "modifies Object prototype through unsafe keys",
+      "uses too many classes",
+      "creates circular arrays",
+      "is a Promise leak"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `prototype pollution` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with modifies object prototype through unsafe keys",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `regular expression` in JavaScript/web development?",
+    "options": [
+      "matches string patterns",
+      "compiles TypeScript",
+      "encrypts values",
+      "stores state"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `regular expression` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with matches string patterns",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `ReDoS` in JavaScript/web development?",
+    "options": [
+      "uses vulnerable regex to cause denial of service",
+      "is Redis only",
+      "is React rendering",
+      "is route caching"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `ReDoS` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with uses vulnerable regex to cause denial of service",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Big O` in JavaScript/web development?",
+    "options": [
+      "describes how cost grows with input size",
+      "is JavaScript syntax",
+      "is HTTP status",
+      "is bundle version"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Big O` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with describes how cost grows with input size",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `binary search` in JavaScript/web development?",
+    "options": [
+      "requires sorted data",
+      "works on any unsorted data",
+      "is always O(n)",
+      "is a DOM API"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `binary search` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with requires sorted data",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `stack` in JavaScript/web development?",
+    "options": [
+      "is last-in first-out",
+      "is first-in first-out",
+      "is sorted map",
+      "is only call stack"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `stack` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is last-in first-out",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `queue` in JavaScript/web development?",
+    "options": [
+      "is first-in first-out",
+      "is last-in first-out",
+      "is always recursive",
+      "is only a Promise"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `queue` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is first-in first-out",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Map` in JavaScript/web development?",
+    "options": [
+      "stores key-value pairs and preserves insertion order",
+      "only stores strings",
+      "cannot be iterated",
+      "is weak by default"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Map` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with stores key-value pairs and preserves insertion order",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Set` in JavaScript/web development?",
+    "options": [
+      "stores unique values",
+      "stores key-value pairs",
+      "allows duplicates",
+      "only stores strings"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Set` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with stores unique values",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `WeakMap` in JavaScript/web development?",
+    "options": [
+      "does not prevent object keys from garbage collection",
+      "can use string keys",
+      "can be fully iterated",
+      "has size property"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `WeakMap` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with does not prevent object keys from garbage collection",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Date` in JavaScript/web development?",
+    "options": [
+      "is mutable and has timezone/parsing quirks",
+      "is immutable",
+      "stores only UTC strings",
+      "cannot format values"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Date` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is mutable and has timezone/parsing quirks",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Intl` in JavaScript/web development?",
+    "options": [
+      "provides locale-aware formatting",
+      "encrypts strings",
+      "parses JWT",
+      "creates WebSocket"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Intl` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with provides locale-aware formatting",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `performance.now` in JavaScript/web development?",
+    "options": [
+      "gives high-resolution monotonic timestamp",
+      "gives formatted date",
+      "returns server time",
+      "is crypto-safe random"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `performance.now` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with gives high-resolution monotonic timestamp",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Math.random` in JavaScript/web development?",
+    "options": [
+      "is not suitable for secure tokens",
+      "is cryptographically secure",
+      "always returns integers",
+      "returns 1 to 100"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Math.random` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is not suitable for secure tokens",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `crypto.randomUUID` in JavaScript/web development?",
+    "options": [
+      "generates a random UUID",
+      "encrypts password",
+      "parses token",
+      "creates a cookie"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `crypto.randomUUID` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with generates a random uuid",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `JSON.parse` in JavaScript/web development?",
+    "options": [
+      "converts JSON string to JavaScript value",
+      "converts object to JSON string",
+      "deep freezes object",
+      "validates schema"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `JSON.parse` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with converts json string to javascript value",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `JSON.stringify` in JavaScript/web development?",
+    "options": [
+      "converts JavaScript value to JSON string",
+      "parses JSON text",
+      "keeps functions",
+      "handles circular references automatically"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `JSON.stringify` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with converts javascript value to json string",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `structuredClone` in JavaScript/web development?",
+    "options": [
+      "deep clones many supported values",
+      "clones functions",
+      "preserves all class prototypes always",
+      "turns values into JSON"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `structuredClone` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with deep clones many supported values",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Object.hasOwn` in JavaScript/web development?",
+    "options": [
+      "checks own property safely",
+      "checks inherited properties only",
+      "deep clones object",
+      "sorts keys"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Object.hasOwn` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with checks own property safely",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Object.defineProperty` in JavaScript/web development?",
+    "options": [
+      "defines property descriptor",
+      "deep clones object",
+      "creates Promise",
+      "imports module"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Object.defineProperty` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with defines property descriptor",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Reflect` in JavaScript/web development?",
+    "options": [
+      "provides methods for default object operations",
+      "is only DOM reflection",
+      "is CSS parser",
+      "is a database API"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Reflect` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with provides methods for default object operations",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Proxy trap` in JavaScript/web development?",
+    "options": [
+      "intercepts operations on target object",
+      "catches only errors",
+      "runs only for arrays",
+      "creates microtask"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Proxy trap` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with intercepts operations on target object",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Promise.all` in JavaScript/web development?",
+    "options": [
+      "fails fast on first rejection",
+      "returns all statuses",
+      "runs tasks sequentially",
+      "ignores rejection"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Promise.all` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with fails fast on first rejection",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Promise.allSettled` in JavaScript/web development?",
+    "options": [
+      "returns fulfilled/rejected status for every Promise",
+      "rejects on first failure",
+      "runs only one Promise",
+      "cancels pending Promises"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Promise.allSettled` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with returns fulfilled/rejected status for every promise",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Promise.race` in JavaScript/web development?",
+    "options": [
+      "settles with the first settled Promise",
+      "waits for all",
+      "returns fastest fulfilled only",
+      "ignores rejections"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Promise.race` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with settles with the first settled promise",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Promise.any` in JavaScript/web development?",
+    "options": [
+      "fulfills with first fulfilled Promise",
+      "settles with first rejected Promise",
+      "waits for all fulfilled",
+      "never rejects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Promise.any` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with fulfills with first fulfilled promise",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `async iterator` in JavaScript/web development?",
+    "options": [
+      "can be consumed with for await...of",
+      "is only array map",
+      "is sync only",
+      "is a CSS iterator"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `async iterator` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with can be consumed with for await...of",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `generator` in JavaScript/web development?",
+    "options": [
+      "returns an iterator object",
+      "returns a Promise always",
+      "runs only once automatically",
+      "is a class only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `generator` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with returns an iterator object",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `top-level await` in JavaScript/web development?",
+    "options": [
+      "can delay module graph execution",
+      "is never allowed",
+      "blocks the operating system",
+      "deletes exports"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `top-level await` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with can delay module graph execution",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `ESM live binding` in JavaScript/web development?",
+    "options": [
+      "means imported binding reflects exported changes",
+      "means value is copied once",
+      "means import is mutable locally",
+      "means only default exports update"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `ESM live binding` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with means imported binding reflects exported changes",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `CommonJS` in JavaScript/web development?",
+    "options": [
+      "uses require and module.exports",
+      "uses only import/export",
+      "runs only in browsers",
+      "cannot export objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `CommonJS` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with uses require and module.exports",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `package-lock` in JavaScript/web development?",
+    "options": [
+      "locks dependency versions for reproducible install",
+      "stores app secrets",
+      "contains source code only",
+      "runs tests"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `package-lock` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with locks dependency versions for reproducible install",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `semver` in JavaScript/web development?",
+    "options": [
+      "uses MAJOR.MINOR.PATCH",
+      "uses DAY.MONTH.YEAR",
+      "uses PATCH.MINOR.MAJOR",
+      "uses BUILD.NAME.DATE"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `semver` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with uses major.minor.patch",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `devDependencies` in JavaScript/web development?",
+    "options": [
+      "are usually needed only for development/build/test",
+      "are always needed at runtime",
+      "are browser-only",
+      "are secret packages"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `devDependencies` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with are usually needed only for development/build/test",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `middleware order` in JavaScript/web development?",
+    "options": [
+      "matters because earlier middleware affects later handlers",
+      "never matters",
+      "only matters in CSS",
+      "only matters in database"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `middleware order` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with matters because earlier middleware affects later handlers",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `body parser` in JavaScript/web development?",
+    "options": [
+      "parses request body",
+      "encrypts response",
+      "starts server",
+      "creates database"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `body parser` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with parses request body",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `request body limit` in JavaScript/web development?",
+    "options": [
+      "prevents huge payload abuse",
+      "increases upload speed",
+      "removes CORS",
+      "encrypts body"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `request body limit` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with prevents huge payload abuse",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `connection pool` in JavaScript/web development?",
+    "options": [
+      "reuses limited connections efficiently",
+      "opens unlimited connections",
+      "removes database auth",
+      "stores user sessions only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `connection pool` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with reuses limited connections efficiently",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `database index` in JavaScript/web development?",
+    "options": [
+      "speeds reads but costs storage/write overhead",
+      "always speeds everything with no cost",
+      "only validates data",
+      "encrypts rows"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `database index` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with speeds reads but costs storage/write overhead",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `N+1 query` in JavaScript/web development?",
+    "options": [
+      "one query causes many additional queries",
+      "one query only",
+      "no database query",
+      "frontend loop only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `N+1 query` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with one query causes many additional queries",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `transaction` in JavaScript/web development?",
+    "options": [
+      "groups operations as one unit of work",
+      "is only an HTTP request",
+      "is a Promise",
+      "is a DOM event"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `transaction` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with groups operations as one unit of work",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `ACID` in JavaScript/web development?",
+    "options": [
+      "stands for Atomicity, Consistency, Isolation, Durability",
+      "stands for Async, Cache, Import, Data",
+      "is a CSS rule",
+      "is a JS operator"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `ACID` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with stands for atomicity, consistency, isolation, durability",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `optimistic locking` in JavaScript/web development?",
+    "options": [
+      "uses version check to detect conflicts",
+      "locks resource before editing",
+      "ignores conflicts",
+      "requires WebSocket"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `optimistic locking` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with uses version check to detect conflicts",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `soft delete` in JavaScript/web development?",
+    "options": [
+      "marks data as deleted instead of removing it",
+      "permanently deletes data",
+      "clears cache only",
+      "deletes UI only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `soft delete` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with marks data as deleted instead of removing it",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `tenant isolation` in JavaScript/web development?",
+    "options": [
+      "prevents one tenant accessing another tenant's data",
+      "only changes theme",
+      "stores tenants in localStorage",
+      "is frontend-only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `tenant isolation` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with prevents one tenant accessing another tenant's data",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `IDOR` in JavaScript/web development?",
+    "options": [
+      "is insecure direct object reference",
+      "is a CSS issue",
+      "means invalid DOM order",
+      "is image data object response"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `IDOR` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is insecure direct object reference",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `RBAC` in JavaScript/web development?",
+    "options": [
+      "controls access based on roles",
+      "controls access based only on IP",
+      "is CSS role binding",
+      "is database backup"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `RBAC` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with controls access based on roles",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `least privilege` in JavaScript/web development?",
+    "options": [
+      "gives only required permissions",
+      "gives admin to all users",
+      "removes auth",
+      "stores passwords"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `least privilege` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with gives only required permissions",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `audit log` in JavaScript/web development?",
+    "options": [
+      "records important actions for traceability",
+      "stores CSS",
+      "is same as console.log always",
+      "stores passwords"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `audit log` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with records important actions for traceability",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `feature flag` in JavaScript/web development?",
+    "options": [
+      "toggles behavior without redeploying",
+      "is only a CSS class",
+      "is a database index",
+      "is a Promise state"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `feature flag` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with toggles behavior without redeploying",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `canary release` in JavaScript/web development?",
+    "options": [
+      "rolls out to small subset first",
+      "deploys to everyone instantly",
+      "is only local testing",
+      "deletes old version"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `canary release` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with rolls out to small subset first",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `rollback` in JavaScript/web development?",
+    "options": [
+      "returns to previous working version",
+      "deletes database",
+      "updates package only",
+      "formats code"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `rollback` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with returns to previous working version",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `observability` in JavaScript/web development?",
+    "options": [
+      "uses logs metrics and traces to understand systems",
+      "means console.log only",
+      "means uptime only",
+      "means unit tests only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `observability` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with uses logs metrics and traces to understand systems",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `metric` in JavaScript/web development?",
+    "options": [
+      "is numeric measurement over time",
+      "is a stack trace",
+      "is a CSS class",
+      "is a single git commit"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `metric` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with is numeric measurement over time",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `trace` in JavaScript/web development?",
+    "options": [
+      "shows request path through operations/services",
+      "is only CSS trace",
+      "is database row",
+      "is package version"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `trace` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with shows request path through operations/services",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `p95 latency` in JavaScript/web development?",
+    "options": [
+      "means 95% of requests are at or below that latency",
+      "means average latency",
+      "means max latency",
+      "means 5% latency"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `p95 latency` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with means 95% of requests are at or below that latency",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `throughput` in JavaScript/web development?",
+    "options": [
+      "means work handled per time",
+      "means response time",
+      "means memory size",
+      "means error stack"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `throughput` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with means work handled per time",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `health check` in JavaScript/web development?",
+    "options": [
+      "shows whether service is healthy",
+      "logs in a user",
+      "creates database",
+      "formats code"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `health check` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with shows whether service is healthy",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `liveness check` in JavaScript/web development?",
+    "options": [
+      "checks whether process should be restarted",
+      "checks if app can receive traffic fully",
+      "checks user login",
+      "checks CSS"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `liveness check` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with checks whether process should be restarted",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `readiness check` in JavaScript/web development?",
+    "options": [
+      "checks whether app is ready for traffic",
+      "checks only process alive",
+      "checks browser cache",
+      "checks package version"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `readiness check` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with checks whether app is ready for traffic",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `load balancer` in JavaScript/web development?",
+    "options": [
+      "distributes traffic across servers",
+      "sorts database rows",
+      "bundles JS",
+      "parses JSON"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `load balancer` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with distributes traffic across servers",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `horizontal scaling` in JavaScript/web development?",
+    "options": [
+      "adds more machines or processes",
+      "makes one machine bigger",
+      "removes cache",
+      "reduces users"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `horizontal scaling` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with adds more machines or processes",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `vertical scaling` in JavaScript/web development?",
+    "options": [
+      "adds more resources to one machine",
+      "adds more servers",
+      "adds CDN only",
+      "splits database"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `vertical scaling` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with adds more resources to one machine",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `sticky session` in JavaScript/web development?",
+    "options": [
+      "routes same client to same server",
+      "keeps session forever",
+      "encrypts cookies",
+      "stores JWT"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `sticky session` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with routes same client to same server",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `CDN` in JavaScript/web development?",
+    "options": [
+      "serves content from locations near users",
+      "is a database",
+      "is localStorage",
+      "is a Node package"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `CDN` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with serves content from locations near users",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `ETag` in JavaScript/web development?",
+    "options": [
+      "validates cached response freshness",
+      "is an HTML tag",
+      "is a JWT",
+      "is a database key"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `ETag` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with validates cached response freshness",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `Cache-Control` in JavaScript/web development?",
+    "options": [
+      "controls HTTP caching behavior",
+      "controls JS garbage collection",
+      "controls CORS only",
+      "controls cookies only"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `Cache-Control` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with controls http caching behavior",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `stale-while-revalidate` in JavaScript/web development?",
+    "options": [
+      "serves stale cache while refreshing",
+      "never refreshes cache",
+      "blocks all users",
+      "deletes cache"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `stale-while-revalidate` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with serves stale cache while refreshing",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `DNS` in JavaScript/web development?",
+    "options": [
+      "translates domain names to IP addresses",
+      "compiles JavaScript",
+      "renders DOM",
+      "stores cookies"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `DNS` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with translates domain names to ip addresses",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `TLS` in JavaScript/web development?",
+    "options": [
+      "encrypts and authenticates network connection",
+      "is database schema",
+      "is JavaScript runtime",
+      "is CSS rule"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `TLS` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with encrypts and authenticates network connection",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `HTTP/2` in JavaScript/web development?",
+    "options": [
+      "supports multiplexing streams over one connection",
+      "removes need for TLS",
+      "allows only one request",
+      "has no headers"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `HTTP/2` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with supports multiplexing streams over one connection",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `WebRTC` in JavaScript/web development?",
+    "options": [
+      "supports peer-to-peer realtime media/data",
+      "is HTTP caching",
+      "is DOM rendering",
+      "is JSON parsing"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `WebRTC` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with supports peer-to-peer realtime media/data",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the best description of `WebAssembly` in JavaScript/web development?",
+    "options": [
+      "runs compiled low-level code in web environments",
+      "replaces JavaScript completely",
+      "is CSS format",
+      "is database engine"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Why is `WebAssembly` important in real-world JavaScript applications?",
+    "options": [
+      "It helps with runs compiled low-level code in web environments",
+      "It only changes code formatting",
+      "It is required only for CSS styling",
+      "It only works in HTML comments"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the main risk of using `forEach` with async/await?",
+    "options": [
+      "forEach does not wait for async callbacks",
+      "it runs sequentially by default",
+      "it blocks the event loop",
+      "it converts promises to values"
+    ],
+    "ans": 0
+  }
+]

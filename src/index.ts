@@ -180,55 +180,71 @@ const app = new Elysia()
   )
   .post(
     "/openai",
-    async ({ body }) => {
+    async ({ body, set }) => {
       const page = await browser.newPage();
-      console.log("Opening new page");
-      await page.setViewportSize({ width: 1280, height: 720 });
-      await page.goto("https://chatgpt.com/");
-      console.log("Page opened");
-
-      await page.locator("#prompt-textarea > p").waitFor({ state: "visible" });
-      console.log("Area found");
-      await page
-        .locator("#prompt-textarea > p")
-        .pressSequentially((body as { text: string }).text);
-
-      await page.locator("#composer-submit-button").click();
-      console.log("Clicked");
-      const response = await page.waitForResponse((response) =>
-        response.url().endsWith("/conversation"),
-      );
-      console.log("Response received");
-      const res = await response.text();
-      const data: string = JSON.parse(JSON.stringify(res));
-      let str = "";
-      const lines = data.split("\n");
-      console.log(lines.length);
-
       try {
-        for (let i = 0; i < lines.length; i++) {
-          let line = lines[i].trim();
+        console.log("Opening new page");
+        await page.setViewportSize({ width: 1280, height: 720 });
+        await page.goto(
+          "https://chatgpt.com/c/6a427fbd-a228-83e8-8e39-5dc52b54f8c2",
+        );
+        console.log("Page opened");
 
-          if (!line.startsWith("data: {")) continue;
+        await page
+          .getByRole("textbox", { name: "Chat with ChatGPT" })
+          .getByRole("paragraph")
+          .waitFor({ state: "visible" });
+        console.log("Area found");
 
-          line = line.replace("data:", "").trim();
+        await page
+          .getByRole("textbox", { name: "Chat with ChatGPT" })
+          .getByRole("paragraph")
+          .click();
+        console.log("Area clicked");
 
-          const parsedLine = JSON.parse(line);
-          console.log(JSON.stringify(parsedLine, null, 2));
-          if (typeof parsedLine.v === "string") str += parsedLine.v;
-          if (Array.isArray(parsedLine.v)) {
-            for (const v of parsedLine.v) {
-              if (v.p.startsWith("/message/content")) str += v.v;
-              else continue;
+        await page
+          .getByRole("textbox", { name: "Chat with ChatGPT" })
+          .pressSequentially((body as { text: string }).text);
+        await page.getByTestId("send-button").click();
+        console.log("Clicked");
+        const response = await page.waitForResponse((response) =>
+          response.url().endsWith("/conversation"),
+        );
+        console.log("Response received");
+        const res = await response.text();
+        const data: string = JSON.parse(JSON.stringify(res));
+        let str = "";
+        const lines = data.split("\n");
+
+        try {
+          for (let i = 0; i < lines.length; i++) {
+            let line = lines[i].trim();
+
+            if (!line.startsWith("data: {")) continue;
+
+            line = line.replace("data:", "").trim();
+
+            const parsedLine = JSON.parse(line);
+            if (typeof parsedLine.v === "string") str += parsedLine.v;
+            if (Array.isArray(parsedLine.v)) {
+              for (const v of parsedLine.v) {
+                if (v.p.startsWith("/message/content")) str += v.v;
+                else continue;
+              }
             }
           }
+        } catch (error) {
+          console.log(error);
         }
-      } catch (error) {
-        console.log(error);
-      }
 
-      await page.close();
-      return { text: str };
+        await page.close();
+        return { text: str };
+      } catch (error) {
+        await page.close();
+        console.log(error);
+        set.status = 500;
+        return { text: "" };
+      }
     },
     {
       body: z.object({

@@ -13,7 +13,8 @@ if (!fs.existsSync(QST_DIR)) {
 async function callOpenAIAndSave() {
   try {
     const payload = {
-      text: `so you are goin got give me only in json response, no markdown nothing pure json, the json will be an array with qst:string, options:string[], ans index of option so u will generate 15 javascript related question with options and ans and in json give proper interviewer type questions`,
+      // text: `so you are goin got give me only in json response, no markdown nothing pure json, the json will be an array with qst:string, options:string[], ans index of option so u will generate 15 javascript related question with options and ans and in json give proper interviewer type questions`,
+      text: "make sure all are different and new question from each others and old ones now create new 15 questions and return in json format only",
     };
 
     const res = await fetch("http://localhost:4001/openai", {
@@ -56,7 +57,7 @@ async function callOpenAIAndSave() {
 callOpenAIAndSave();
 
 // Run every 5 minutes
-setInterval(callOpenAIAndSave, 5 * 60 * 1000);
+setInterval(callOpenAIAndSave, 1 * 60 * 1000);
 
 app.get("/", () => {
   return {

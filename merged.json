@@ -1,0 +1,3362 @@
+[
+  {
+    "qst": "What is the output of `typeof null` in JavaScript?",
+    "options": [
+      "\"null\"",
+      "\"object\"",
+      "\"undefined\"",
+      "\"boolean\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a new array with all elements that pass a test?",
+    "options": [
+      "map()",
+      "filter()",
+      "reduce()",
+      "forEach()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the primary difference between `let` and `var`?",
+    "options": [
+      "let supports hoisting but var does not",
+      "var is block scoped",
+      "let is block scoped",
+      "var cannot be reassigned"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `[] + []` return?",
+    "options": [
+      "0",
+      "undefined",
+      "\"\"",
+      "NaN"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which statement about closures is correct?",
+    "options": [
+      "Closures only work with async functions",
+      "Closures allow access to outer scope variables after execution",
+      "Closures prevent memory leaks",
+      "Closures replace classes"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of the `use strict` directive?",
+    "options": [
+      "Improve rendering performance",
+      "Enable strict parsing and error handling",
+      "Compile JavaScript to machine code",
+      "Disable asynchronous execution"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method transforms each element and returns a new array?",
+    "options": [
+      "map()",
+      "filter()",
+      "find()",
+      "some()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does the `===` operator do?",
+    "options": [
+      "Compares value only",
+      "Compares type only",
+      "Compares value and type",
+      "Assigns value"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `Promise.resolve(5)`?",
+    "options": [
+      "A number",
+      "A Promise resolved with value 5",
+      "undefined",
+      "An async function"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword is used to handle errors in asynchronous code with async/await?",
+    "options": [
+      "catch",
+      "throw",
+      "try...catch",
+      "finally"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What happens when `setTimeout(fn, 0)` is called?",
+    "options": [
+      "Runs immediately",
+      "Adds callback to event queue",
+      "Blocks execution",
+      "Creates a thread"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is event delegation?",
+    "options": [
+      "Attaching listeners to child elements only",
+      "Using a parent element to handle child events",
+      "Preventing event bubbling",
+      "Creating custom events"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which of these is NOT a primitive type in JavaScript?",
+    "options": [
+      "string",
+      "number",
+      "object",
+      "boolean"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the result of `Boolean([])`?",
+    "options": [
+      "false",
+      "true",
+      "undefined",
+      "throws error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Why would an interviewer prefer `const` by default?",
+    "options": [
+      "It improves execution speed",
+      "It prevents reassignment and improves code predictability",
+      "It makes variables global",
+      "It allows redeclaration"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a new array with elements that pass a test function?",
+    "options": [
+      "map()",
+      "filter()",
+      "reduce()",
+      "forEach()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the main difference between `let` and `var`?",
+    "options": [
+      "`let` is block scoped, `var` is function scoped",
+      "`var` is block scoped, `let` is global scoped",
+      "Both behave the same",
+      "`let` cannot store objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `Promise.all()` do if one promise rejects?",
+    "options": [
+      "Wait for all promises",
+      "Ignore rejected promise",
+      "Reject immediately",
+      "Retry failed promise"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword prevents reassignment of a variable binding?",
+    "options": [
+      "static",
+      "final",
+      "const",
+      "fixed"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does the spread operator (`...`) do for arrays?",
+    "options": [
+      "Deletes elements",
+      "Copies/expands iterable elements",
+      "Sorts arrays",
+      "Converts to string"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `[] == false`?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Throws error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which event loop queue has higher priority in JavaScript runtime execution?",
+    "options": [
+      "Callback queue",
+      "Microtask queue",
+      "Timer queue",
+      "Render queue"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is closure in JavaScript?",
+    "options": [
+      "A loop construct",
+      "A function with access to its outer scope",
+      "An object method",
+      "A memory optimization"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Array.prototype.map()` return?",
+    "options": [
+      "Modified original array",
+      "Boolean",
+      "New transformed array",
+      "Single value"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the purpose of `use strict`?",
+    "options": [
+      "Increase execution speed",
+      "Enable stricter parsing and error handling",
+      "Compress code",
+      "Allow global variables"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about arrow functions is correct?",
+    "options": [
+      "They have their own `this`",
+      "They inherit `this` from surrounding scope",
+      "They can only return objects",
+      "They are hoisted like function declarations"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `setTimeout(fn, 0)` guarantee?",
+    "options": [
+      "Immediate execution",
+      "Execution after current call stack clears",
+      "Execution before promises",
+      "Synchronous execution"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `Boolean(\"0\")`?",
+    "options": [
+      "false",
+      "0",
+      "true",
+      "undefined"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which feature allows asynchronous code to look synchronous?",
+    "options": [
+      "Generators",
+      "Callbacks",
+      "async/await",
+      "setInterval"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log([] == false)` output?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which keyword creates a block-scoped variable?",
+    "options": [
+      "var",
+      "const",
+      "let",
+      "Both let and const"
+    ],
+    "ans": 3
+  },
+  {
+    "qst": "What does the spread operator (`...`) do in arrays?",
+    "options": [
+      "Deletes elements",
+      "Copies or expands iterable elements",
+      "Converts array to string",
+      "Freezes the array"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `Promise.resolve(5).then(console.log)` print?",
+    "options": [
+      "Promise object",
+      "undefined",
+      "5",
+      "Error"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log(0.1 + 0.2 === 0.3)`?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "NaN"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method transforms every element and returns a new array?",
+    "options": [
+      "map()",
+      "find()",
+      "some()",
+      "every()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does event bubbling mean in JavaScript?",
+    "options": [
+      "Events move from child to parent",
+      "Events move from parent to child",
+      "Events stop automatically",
+      "Events execute asynchronously"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which of the following is NOT a primitive type in JavaScript?",
+    "options": [
+      "string",
+      "boolean",
+      "object",
+      "bigint"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the difference between `==` and `===`?",
+    "options": [
+      "No difference",
+      "`==` compares values only, `===` compares value and type",
+      "`===` converts types automatically",
+      "`==` is faster"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `setTimeout(fn, 0)` do?",
+    "options": [
+      "Execute immediately",
+      "Add callback to event queue after current execution stack",
+      "Block execution",
+      "Run before synchronous code"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which feature allows handling asynchronous operations more cleanly than chained promises?",
+    "options": [
+      "Generators",
+      "async/await",
+      "Modules",
+      "Destructuring"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the difference between `let` and `var`?",
+    "options": [
+      "No difference",
+      "`let` is block scoped, `var` is function scoped",
+      "`var` is block scoped",
+      "`let` cannot store numbers"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword prevents reassignment of a variable reference?",
+    "options": [
+      "let",
+      "static",
+      "const",
+      "final"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is a closure in JavaScript?",
+    "options": [
+      "A way to close browser tabs",
+      "A function bundled with its lexical environment",
+      "An object constructor",
+      "A loop control mechanism"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `===` operator check?",
+    "options": [
+      "Value only",
+      "Reference only",
+      "Value and type equality",
+      "Memory location"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `Promise.resolve(1).then(x => x + 1)`?",
+    "options": [
+      "2",
+      "Promise {2}",
+      "undefined",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `async/await` is correct?",
+    "options": [
+      "It blocks the main thread",
+      "It is syntax built on top of Promises",
+      "It replaces callbacks entirely",
+      "It only works in browsers"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is hoisting in JavaScript?",
+    "options": [
+      "Moving functions to another file",
+      "Behavior where declarations are processed before execution",
+      "Automatic optimization",
+      "Copying variables"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method removes the last element from an array?",
+    "options": [
+      "shift()",
+      "splice()",
+      "pop()",
+      "slice()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `Object.keys({a:1,b:2})` return?",
+    "options": [
+      "['a','b']",
+      "[1,2]",
+      "{a,b}",
+      "undefined"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of the JavaScript event loop?",
+    "options": [
+      "Handle memory allocation",
+      "Execute synchronous code only",
+      "Manage execution of call stack and async tasks",
+      "Create objects automatically"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of typeof null in JavaScript?",
+    "options": [
+      "\"null\"",
+      "\"object\"",
+      "\"undefined\"",
+      "\"number\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the main difference between let and var?",
+    "options": [
+      "let is function scoped, var is block scoped",
+      "var supports constants",
+      "let is block scoped, var is function scoped",
+      "No difference"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will Promise.all() do if one promise rejects?",
+    "options": [
+      "Wait for all promises",
+      "Ignore rejected promise",
+      "Reject immediately",
+      "Return partial results"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword is used to define an asynchronous function?",
+    "options": [
+      "async",
+      "await",
+      "defer",
+      "promise"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the output of [] == false ?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Throws error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which array method returns a single accumulated value?",
+    "options": [
+      "reduce()",
+      "filter()",
+      "map()",
+      "find()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does the spread operator (...) do?",
+    "options": [
+      "Copies and expands iterable values",
+      "Creates private variables",
+      "Stops execution",
+      "Combines only objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of use strict in JavaScript?",
+    "options": [
+      "Improves UI rendering",
+      "Enables stricter parsing and error handling",
+      "Makes code asynchronous",
+      "Reduces memory usage"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about === is correct?",
+    "options": [
+      "Compares value only",
+      "Compares type only",
+      "Compares both value and type",
+      "Converts values automatically"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does optional chaining (?.) prevent?",
+    "options": [
+      "Infinite loops",
+      "Errors from accessing null or undefined properties",
+      "Duplicate objects",
+      "Memory leaks"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of '2' + 2 in JavaScript?",
+    "options": [
+      "4",
+      "22",
+      "NaN",
+      "Undefined"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method is used to create a new array with elements that pass a test?",
+    "options": [
+      "map()",
+      "reduce()",
+      "filter()",
+      "find()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `[] + []` evaluate to?",
+    "options": [
+      "0",
+      "undefined",
+      "\"\"",
+      "NaN"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does a JavaScript Promise represent?",
+    "options": [
+      "A loop operation",
+      "An asynchronous operation result",
+      "A database connection",
+      "A class instance"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `Boolean(\"false\")` return?",
+    "options": [
+      "false",
+      "undefined",
+      "true",
+      "NaN"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which operator checks both value and type equality?",
+    "options": [
+      "==",
+      "===",
+      "!=",
+      "="
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is event delegation in JavaScript?",
+    "options": [
+      "Attaching multiple listeners to child elements",
+      "Using one parent listener to handle child events",
+      "Removing event listeners automatically",
+      "Creating custom browser events"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `async/await` simplify?",
+    "options": [
+      "DOM manipulation",
+      "Object creation",
+      "Asynchronous programming with Promises",
+      "CSS rendering"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the result of `typeof NaN`?",
+    "options": [
+      "\"NaN\"",
+      "\"number\"",
+      "\"undefined\"",
+      "\"object\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What happens when using `const` with objects?",
+    "options": [
+      "Object becomes immutable",
+      "Properties cannot change",
+      "Reference cannot be reassigned",
+      "Object is frozen automatically"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will be the output of `typeof null` in JavaScript?",
+    "options": [
+      "\"null\"",
+      "\"object\"",
+      "\"undefined\"",
+      "\"number\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method is used to create a new array with all elements that pass a test?",
+    "options": [
+      "map()",
+      "filter()",
+      "reduce()",
+      "forEach()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `[] == false`?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "TypeError"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does the `bind()` method do?",
+    "options": [
+      "Immediately invokes a function",
+      "Creates a new function with fixed `this` value",
+      "Copies a function",
+      "Blocks execution"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `typeof NaN`?",
+    "options": [
+      "\"nan\"",
+      "\"number\"",
+      "\"undefined\"",
+      "\"object\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about promises is correct?",
+    "options": [
+      "Promises execute synchronously",
+      "Promises represent future completion or failure of async operations",
+      "Promises replace functions",
+      "Promises cannot be chained"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of `async/await`?",
+    "options": [
+      "To make code synchronous",
+      "To simplify working with Promises",
+      "To replace callbacks entirely",
+      "To improve memory usage"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method converts a JSON string into a JavaScript object?",
+    "options": [
+      "JSON.parse()",
+      "JSON.stringify()",
+      "Object.parse()",
+      "JSON.convert()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `[] == false` evaluate to?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does the spread operator (`...`) do in JavaScript?",
+    "options": [
+      "Combines or expands iterable elements",
+      "Creates classes",
+      "Declares variables",
+      "Defines promises"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which array method executes a reducer function and returns a single value?",
+    "options": [
+      "reduce()",
+      "map()",
+      "forEach()",
+      "some()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `Array.isArray([])` return?",
+    "options": [
+      "false",
+      "undefined",
+      "true",
+      "null"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `[] == false` return?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "TypeError"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which array method creates a new array without modifying the original array?",
+    "options": [
+      "splice()",
+      "push()",
+      "slice()",
+      "pop()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log(typeof NaN)` output?",
+    "options": [
+      "\"NaN\"",
+      "\"number\"",
+      "\"undefined\"",
+      "\"object\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method is used to add one or more elements at the end of an array?",
+    "options": [
+      "shift()",
+      "unshift()",
+      "push()",
+      "concat()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will happen if an exception is thrown inside an async function?",
+    "options": [
+      "Application crashes",
+      "Promise gets rejected",
+      "Function returns null",
+      "Execution continues silently"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of the `bind()` method?",
+    "options": [
+      "Creates a new array",
+      "Binds a function to a specific `this` context",
+      "Stops execution",
+      "Converts objects into strings"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method is used to create a new array containing only elements that pass a condition?",
+    "options": [
+      "map()",
+      "reduce()",
+      "filter()",
+      "forEach()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the main purpose of JavaScript closures?",
+    "options": [
+      "To stop execution",
+      "To preserve access to outer scope variables",
+      "To improve rendering speed",
+      "To create classes"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `Promise.resolve(5).then(x => x * 2)`?",
+    "options": [
+      "10",
+      "5",
+      "Promise object",
+      "undefined"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `typeof NaN` return?",
+    "options": [
+      "\"nan\"",
+      "\"number\"",
+      "\"undefined\"",
+      "\"object\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `const` is correct?",
+    "options": [
+      "Value can always be reassigned",
+      "Variable must be initialized during declaration",
+      "It creates global variables",
+      "It prevents object mutation"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the spread operator `...` do in arrays?",
+    "options": [
+      "Deletes elements",
+      "Copies or expands iterable elements",
+      "Converts arrays to strings",
+      "Creates loops"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which lifecycle of the event loop executes Promise callbacks?",
+    "options": [
+      "Call Stack",
+      "Microtask Queue",
+      "Callback Queue",
+      "Heap"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `let` and `var` is correct?",
+    "options": [
+      "`var` is block scoped and `let` is function scoped",
+      "`let` is block scoped and `var` is function scoped",
+      "Both are block scoped",
+      "Both are function scoped"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of closures in JavaScript?",
+    "options": [
+      "To style web pages",
+      "To preserve access to outer scope variables after execution",
+      "To define classes",
+      "To optimize network requests"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a new array without modifying the original array?",
+    "options": [
+      "splice()",
+      "push()",
+      "slice()",
+      "pop()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which of the following is asynchronous by default?",
+    "options": [
+      "for loop",
+      "setTimeout()",
+      "JSON.parse()",
+      "Array.map()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `Promise.all()` when one promise rejects?",
+    "options": [
+      "Returns partial success results",
+      "Waits for all promises and ignores errors",
+      "Rejects immediately",
+      "Returns undefined"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which array method is best for transforming every element into a new array?",
+    "options": [
+      "filter()",
+      "reduce()",
+      "map()",
+      "find()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does `bind()` do in JavaScript?",
+    "options": [
+      "Creates a copy of an object",
+      "Binds a function to a specific `this` context",
+      "Executes a function immediately",
+      "Creates promises"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which feature allows splitting code into reusable modules?",
+    "options": [
+      "Callbacks",
+      "Modules using import/export",
+      "Closures",
+      "IIFE"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the main advantage of using async/await?",
+    "options": [
+      "Improves rendering speed",
+      "Makes asynchronous code easier to read and maintain",
+      "Removes promises entirely",
+      "Makes code synchronous"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement correctly describes closures in JavaScript?",
+    "options": [
+      "Functions that execute only once",
+      "Functions bundled with their lexical environment",
+      "Objects with private methods only",
+      "Variables declared globally"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `===` check in JavaScript?",
+    "options": [
+      "Only value equality",
+      "Only type equality",
+      "Both value and type equality",
+      "Reference equality only"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does the event loop handle in JavaScript?",
+    "options": [
+      "Memory allocation",
+      "Execution of asynchronous callbacks",
+      "DOM rendering only",
+      "Variable hoisting"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `Boolean([])`?",
+    "options": [
+      "false",
+      "undefined",
+      "true",
+      "null"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword is used to handle asynchronous operations more cleanly than chained promises?",
+    "options": [
+      "await",
+      "yield",
+      "return",
+      "break"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of `bind()`?",
+    "options": [
+      "Create arrays",
+      "Set the `this` context of a function",
+      "Clone objects",
+      "Stop event propagation"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `Array.isArray({})` return?",
+    "options": [
+      "true",
+      "null",
+      "undefined",
+      "false"
+    ],
+    "ans": 3
+  },
+  {
+    "qst": "What happens when using `map()` on an array?",
+    "options": [
+      "Modifies the original array directly",
+      "Returns a new transformed array",
+      "Removes duplicate values",
+      "Sorts the array"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of optional chaining (`?.`)?",
+    "options": [
+      "Loop through objects",
+      "Safely access nested properties",
+      "Create classes",
+      "Declare constants"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `Promise.resolve(5).then(x => x * 2)`?",
+    "options": [
+      "10",
+      "Promise {10}",
+      "undefined",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will be the output of typeof null in JavaScript?",
+    "options": [
+      "\"null\"",
+      "\"object\"",
+      "\"undefined\"",
+      "\"number\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the === operator compare?",
+    "options": [
+      "Only value",
+      "Only type",
+      "Value and type",
+      "Object references only"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which array method transforms all elements and returns a new array?",
+    "options": [
+      "filter()",
+      "map()",
+      "find()",
+      "some()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of Boolean([])?",
+    "options": [
+      "false",
+      "true",
+      "undefined",
+      "Throws error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about async/await is correct?",
+    "options": [
+      "await can only be used inside async functions",
+      "async makes code synchronous",
+      "await blocks the browser thread",
+      "async returns undefined"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of Object.freeze()?",
+    "options": [
+      "Delete object properties",
+      "Prevent modifications to an object",
+      "Clone an object",
+      "Convert object to JSON"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the spread operator (...) do for arrays?",
+    "options": [
+      "Merges or expands iterable elements",
+      "Deletes array items",
+      "Creates nested arrays",
+      "Sorts arrays"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which data type is NOT primitive in JavaScript?",
+    "options": [
+      "string",
+      "boolean",
+      "object",
+      "number"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword prevents reassignment of a variable but allows mutation of objects?",
+    "options": [
+      "var",
+      "let",
+      "const",
+      "static"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does the `this` keyword refer to inside an arrow function?",
+    "options": [
+      "The function object",
+      "Global object only",
+      "The surrounding lexical context",
+      "Always undefined"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will happen if an async function returns a value?",
+    "options": [
+      "Returns undefined",
+      "Throws an error",
+      "Wraps the value in a resolved Promise",
+      "Returns synchronously"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log(typeof NaN)`?",
+    "options": [
+      "\"nan\"",
+      "\"number\"",
+      "\"undefined\"",
+      "\"object\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which JavaScript feature allows unpacking values from arrays or properties from objects?",
+    "options": [
+      "Destructuring",
+      "Inheritance",
+      "Currying",
+      "Hoisting"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the main difference between `map()` and `forEach()`?",
+    "options": [
+      "map() mutates original array",
+      "forEach() returns a new transformed array",
+      "map() returns a new array while forEach() does not",
+      "There is no difference"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does the `map()` method return?",
+    "options": [
+      "A filtered array",
+      "A new transformed array",
+      "The original array",
+      "A boolean"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `Promise.resolve(5).then(x => x * 2)` resolve to?",
+    "options": [
+      "5",
+      "10",
+      "undefined",
+      "Promise Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `===` is correct?",
+    "options": [
+      "Compares values only",
+      "Compares values and types",
+      "Converts types automatically",
+      "Checks references only"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of the `async` keyword?",
+    "options": [
+      "Creates a class",
+      "Defines asynchronous functions",
+      "Declares variables",
+      "Stops execution"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method removes the last element?",
+    "options": [
+      "shift()",
+      "pop()",
+      "splice()",
+      "slice()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Object.freeze()` do?",
+    "options": [
+      "Deletes properties",
+      "Makes object immutable for modification",
+      "Creates deep copy",
+      "Converts object to JSON"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which feature allows unpacking values from arrays or objects?",
+    "options": [
+      "Spread operator",
+      "Destructuring",
+      "Hoisting",
+      "Currying"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about JavaScript promises is correct?",
+    "options": [
+      "Promises run synchronously",
+      "A promise can only be pending",
+      "A promise can be fulfilled, rejected, or pending",
+      "Promises replace async functions"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does the optional chaining operator `?.` do?",
+    "options": [
+      "Assign values conditionally",
+      "Safely access nested properties",
+      "Create optional parameters",
+      "Merge objects"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which event loop queue has higher priority?",
+    "options": [
+      "Callback Queue",
+      "Microtask Queue",
+      "Render Queue",
+      "Animation Queue"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(0.1 + 0.2 === 0.3)` return?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the spread operator (`...`) do with arrays?",
+    "options": [
+      "Deletes elements",
+      "Expands iterable elements",
+      "Converts array to object",
+      "Loops automatically"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which of the following is true about `===`?",
+    "options": [
+      "Checks value only",
+      "Performs type coercion",
+      "Checks value and type",
+      "Works only with numbers"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the result of `Promise.all()` if one promise rejects?",
+    "options": [
+      "Returns partial results",
+      "Rejects immediately",
+      "Ignores rejection",
+      "Retries automatically"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `typeof null` return in JavaScript?",
+    "options": [
+      "\"null\"",
+      "\"object\"",
+      "\"undefined\"",
+      "\"boolean\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which equality operator compares both value and type?",
+    "options": [
+      "==",
+      "===",
+      "!=",
+      "="
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(0.1 + 0.2 === 0.3)`?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "TypeError"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a shallow copy of an array?",
+    "options": [
+      "splice()",
+      "slice()",
+      "concat()",
+      "Both slice() and concat()"
+    ],
+    "ans": 3
+  },
+  {
+    "qst": "What is the purpose of the `finally` block in a try-catch statement?",
+    "options": [
+      "Executes only on errors",
+      "Executes only if catch runs",
+      "Always executes after try/catch",
+      "Skips exceptions"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log('5' - 2)`?",
+    "options": [
+      "52",
+      "3",
+      "NaN",
+      "TypeError"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which operator is used to safely access nested object properties?",
+    "options": [
+      "??",
+      "?.",
+      "=>",
+      "&&"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `bind()` method return?",
+    "options": [
+      "A copied object",
+      "A new function with bound context",
+      "A promise",
+      "An array"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log([1,2,3] + [4,5])`?",
+    "options": [
+      "[1,2,3,4,5]",
+      "1,2,34,5",
+      "NaN",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the default value of `this` inside a regular function in strict mode?",
+    "options": [
+      "window",
+      "global",
+      "undefined",
+      "the function itself"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which collection type allows keys of any data type and preserves insertion order?",
+    "options": [
+      "Object",
+      "Set",
+      "Map",
+      "WeakSet"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `Number('')` return?",
+    "options": [
+      "NaN",
+      "0",
+      "undefined",
+      "null"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which JavaScript method executes a reducer function over an array?",
+    "options": [
+      "filter()",
+      "reduce()",
+      "every()",
+      "find()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log(!!'JavaScript')`?",
+    "options": [
+      "false",
+      "true",
+      "undefined",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `Symbol` type primarily provide?",
+    "options": [
+      "Numeric precision",
+      "Unique identifiers",
+      "Array indexing",
+      "Function overloading"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(typeof undefined)`?",
+    "options": [
+      "\"null\"",
+      "\"object\"",
+      "\"undefined\"",
+      "\"string\""
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which method is used to merge properties from one or more objects into a target object?",
+    "options": [
+      "Object.assign()",
+      "Object.merge()",
+      "Object.copy()",
+      "Object.combine()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `parseInt('101', 2)` return?",
+    "options": [
+      "101",
+      "5",
+      "2",
+      "NaN"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log([] === [])`?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword prevents reassignment but allows object mutation?",
+    "options": [
+      "var",
+      "let",
+      "const",
+      "static"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does the `every()` array method return?",
+    "options": [
+      "A transformed array",
+      "First matching element",
+      "Boolean indicating all elements pass",
+      "Total count"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `Math.max()` return when called with no arguments?",
+    "options": [
+      "0",
+      "null",
+      "Infinity",
+      "-Infinity"
+    ],
+    "ans": 3
+  },
+  {
+    "qst": "Which mechanism allows asynchronous code to appear synchronous?",
+    "options": [
+      "Generators",
+      "Promises with async/await",
+      "Closures",
+      "Callbacks"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log('2' * '3')`?",
+    "options": [
+      "6",
+      "23",
+      "NaN",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of `Object.keys()`?",
+    "options": [
+      "Returns object values",
+      "Returns enumerable property names",
+      "Returns nested objects",
+      "Deletes object keys"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `find()` method return if no element matches?",
+    "options": [
+      "false",
+      "null",
+      "undefined",
+      "0"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log(1 < 2 < 3)`?",
+    "options": [
+      "true",
+      "false",
+      "NaN",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which JavaScript feature allows creating reusable object blueprints?",
+    "options": [
+      "Constructor functions and classes",
+      "Arrays",
+      "Modules",
+      "Promises"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `new Set([1,1,2,3]).size` return?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the main purpose of the `WeakMap` object?",
+    "options": [
+      "Store ordered values",
+      "Store key-value pairs with object keys and weak references",
+      "Create immutable objects",
+      "Perform deep cloning"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log('10' + 5 - 3)`?",
+    "options": [
+      "102",
+      "105",
+      "102",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method converts all elements of an array into a single string?",
+    "options": [
+      "join()",
+      "merge()",
+      "combine()",
+      "concat()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the result of `Object.is(NaN, NaN)`?",
+    "options": [
+      "false",
+      "true",
+      "undefined",
+      "TypeError"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(3 ** 2 ** 2)` output?",
+    "options": [
+      "36",
+      "81",
+      "18",
+      "9"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method returns a portion of an array without modifying the original?",
+    "options": [
+      "splice()",
+      "slice()",
+      "shift()",
+      "reverse()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `??` operator return?",
+    "options": [
+      "First truthy value",
+      "Right value only if left is null or undefined",
+      "Boolean result",
+      "Last defined variable"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `Boolean([])` evaluate to?",
+    "options": [
+      "false",
+      "true",
+      "undefined",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which built-in object is commonly used to work with dates and times?",
+    "options": [
+      "Clock",
+      "Timer",
+      "Date",
+      "Time"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log([...'abc'])`?",
+    "options": [
+      "['abc']",
+      "['a','b','c']",
+      "abc",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does the `some()` array method return?",
+    "options": [
+      "First element",
+      "Boolean indicating at least one match",
+      "New array",
+      "Total matches"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What happens when `delete` is used on an array element?",
+    "options": [
+      "Array shrinks",
+      "Element becomes empty but length remains",
+      "Entire array is deleted",
+      "Throws error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which function schedules repeated execution at fixed intervals?",
+    "options": [
+      "setTimeout()",
+      "setInterval()",
+      "requestIdleCallback()",
+      "queueMicrotask()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Number.isInteger(4.0))` output?",
+    "options": [
+      "true",
+      "false",
+      "NaN",
+      "undefined"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which statement about `for...of` is correct?",
+    "options": [
+      "Iterates over object keys",
+      "Iterates over iterable values",
+      "Only works with arrays",
+      "Returns indexes"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(typeof function() {})`?",
+    "options": [
+      "\"object\"",
+      "\"function\"",
+      "\"method\"",
+      "\"undefined\""
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method removes the first element from an array and returns it?",
+    "options": [
+      "pop()",
+      "shift()",
+      "unshift()",
+      "slice()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log(+'42')`?",
+    "options": [
+      "\"42\"",
+      "42",
+      "NaN",
+      "undefined"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which object method prevents adding new properties but allows modifying existing ones?",
+    "options": [
+      "Object.freeze()",
+      "Object.preventExtensions()",
+      "Object.seal()",
+      "Object.lock()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log('5' == 5 && '5' === 5)` return?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "TypeError"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which array method executes a function for each element without returning a new array?",
+    "options": [
+      "map()",
+      "forEach()",
+      "reduce()",
+      "filter()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the purpose of `clearTimeout()`?",
+    "options": [
+      "Restart a timeout",
+      "Pause a timeout",
+      "Cancel a scheduled timeout",
+      "Delete all timers"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.floor(4.9))`?",
+    "options": [
+      "5",
+      "4.9",
+      "4",
+      "Error"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword is used to inherit from a class in JavaScript?",
+    "options": [
+      "inherits",
+      "extends",
+      "super",
+      "prototype"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Array.from('JS')` return?",
+    "options": [
+      "['JS']",
+      "['J','S']",
+      "['J']",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(2 == '2' && 2 !== '2')` output?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "NaN"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns the index of the first matching array element?",
+    "options": [
+      "find()",
+      "findIndex()",
+      "indexOfAll()",
+      "search()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Object.values()` return?",
+    "options": [
+      "Array of keys",
+      "Array of values",
+      "Object entries",
+      "Boolean"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(String(false))`?",
+    "options": [
+      "false",
+      "\"false\"",
+      "0",
+      "undefined"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `class` in JavaScript is correct?",
+    "options": [
+      "Classes are not functions",
+      "Classes are syntactic sugar over prototypes",
+      "Classes support multiple inheritance",
+      "Classes are immutable"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(typeof Symbol('id'))`?",
+    "options": [
+      "\"symbol\"",
+      "\"object\"",
+      "\"string\"",
+      "\"function\""
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a new array containing elements that pass a test?",
+    "options": [
+      "filter()",
+      "map()",
+      "reduce()",
+      "forEach()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the output of `console.log(parseFloat('12.99px'))`?",
+    "options": [
+      "12",
+      "12.99",
+      "NaN",
+      "undefined"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword allows exiting a loop immediately?",
+    "options": [
+      "continue",
+      "break",
+      "return",
+      "stop"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log([1,2] instanceof Array)` return?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What is the purpose of `Object.entries()`?",
+    "options": [
+      "Returns array of key-value pairs",
+      "Returns only keys",
+      "Returns only values",
+      "Clones object"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(5 % 2)` output?",
+    "options": [
+      "2.5",
+      "1",
+      "0",
+      "5"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which loop guarantees at least one execution?",
+    "options": [
+      "for",
+      "while",
+      "do...while",
+      "for...in"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log('a'.repeat(3))` return?",
+    "options": [
+      "aaa",
+      "a3",
+      "['a','a','a']",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method checks whether an array includes a specific value?",
+    "options": [
+      "contains()",
+      "exists()",
+      "includes()",
+      "has()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does `Number.isNaN('abc')` return?",
+    "options": [
+      "true",
+      "false",
+      "NaN",
+      "undefined"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log(Math.trunc(8.75))`?",
+    "options": [
+      "9",
+      "8.75",
+      "8",
+      "7"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which statement about template literals is correct?",
+    "options": [
+      "They use single quotes",
+      "They support embedded expressions",
+      "They only work with strings",
+      "They replace concatenation automatically"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(new Array(3).length)` output?",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "undefined"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which operator checks whether a property exists in an object?",
+    "options": [
+      "exists",
+      "contains",
+      "in",
+      "has"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.ceil(-4.7))`?",
+    "options": [
+      "-5",
+      "-4",
+      "4",
+      "5"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a new array by flattening nested arrays one level deep?",
+    "options": [
+      "flat()",
+      "flatten()",
+      "reduce()",
+      "concat()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `encodeURIComponent()` primarily do?",
+    "options": [
+      "Encrypts strings",
+      "Encodes URI components safely",
+      "Converts JSON",
+      "Creates URLs"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('hello'.charAt(1))` output?",
+    "options": [
+      "h",
+      "e",
+      "l",
+      "o"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which object is used to perform regular expression operations?",
+    "options": [
+      "Regex",
+      "Pattern",
+      "RegExp",
+      "Match"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log([10,20,30].at(-1))` return?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "undefined"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which method converts an object into a JSON string?",
+    "options": [
+      "JSON.parse()",
+      "JSON.stringify()",
+      "JSON.objectify()",
+      "JSON.encode()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the result of `console.log(Math.sign(-8))`?",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "8"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which statement about `const` arrays is correct?",
+    "options": [
+      "Elements cannot change",
+      "Reference cannot be reassigned",
+      "Array becomes immutable",
+      "Methods cannot be called"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('JavaScript'.startsWith('Java'))` output?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which array method combines all elements into a string separated by a delimiter?",
+    "options": [
+      "join()",
+      "split()",
+      "concat()",
+      "merge()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Date.now()` return?",
+    "options": [
+      "Formatted date string",
+      "Current timestamp in milliseconds",
+      "Current timezone",
+      "Date object"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.min(7,3,9))` output?",
+    "options": [
+      "9",
+      "7",
+      "3",
+      "0"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which keyword is used to throw a custom error?",
+    "options": [
+      "catch",
+      "throw",
+      "error",
+      "raise"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Array.of(5))` return?",
+    "options": [
+      "5",
+      "[5]",
+      "[]",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(~5)`?",
+    "options": [
+      "-6",
+      "6",
+      "-5",
+      "5"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a new iterator containing object key-value pairs?",
+    "options": [
+      "Object.keys()",
+      "Object.values()",
+      "Object.entries()",
+      "Object.pairs()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What does `Array.prototype.fill()` do?",
+    "options": [
+      "Removes empty slots",
+      "Fills array elements with a static value",
+      "Creates nested arrays",
+      "Filters values"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('7' > '42')` return?",
+    "options": [
+      "true",
+      "false",
+      "NaN",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which built-in method removes whitespace from both ends of a string?",
+    "options": [
+      "clean()",
+      "trim()",
+      "strip()",
+      "slice()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Object.is(+0, -0))` output?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `WeakSet` is correct?",
+    "options": [
+      "Stores primitive values only",
+      "Stores objects with weak references",
+      "Maintains indexes",
+      "Allows duplicate entries"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log(Math.pow(2, 5))`?",
+    "options": [
+      "10",
+      "25",
+      "32",
+      "64"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which string method extracts a section and returns it as a new string?",
+    "options": [
+      "splice()",
+      "slice()",
+      "split()",
+      "replace()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(8 && 0 && 5)` return?",
+    "options": [
+      "8",
+      "0",
+      "5",
+      "true"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method converts a string to lowercase?",
+    "options": [
+      "toLowerCase()",
+      "lower()",
+      "makeLower()",
+      "convertLower()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Number.parseInt('15px'))` output?",
+    "options": [
+      "15",
+      "NaN",
+      "undefined",
+      "0"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which operator is used to delete an object property?",
+    "options": [
+      "remove",
+      "delete",
+      "unset",
+      "drop"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What is the output of `console.log(Array(2).fill('x'))`?",
+    "options": [
+      "['x','x']",
+      "['x']",
+      "[]",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns the Unicode value of a character at a given position?",
+    "options": [
+      "charCodeAt()",
+      "codePoint()",
+      "unicode()",
+      "charValue()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will be the output of `console.log(1 + true)`?",
+    "options": [
+      "2",
+      "true1",
+      "NaN",
+      "undefined"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns the last index of a specified value in an array?",
+    "options": [
+      "indexOf()",
+      "lastIndexOf()",
+      "findIndex()",
+      "search()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `String.raw()` primarily do?",
+    "options": [
+      "Removes escape characters",
+      "Returns raw string literals",
+      "Encodes strings",
+      "Parses JSON"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.round(4.49))` return?",
+    "options": [
+      "4",
+      "5",
+      "4.5",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which statement about `Object.create()` is correct?",
+    "options": [
+      "Creates an object with a specified prototype",
+      "Clones arrays",
+      "Creates classes",
+      "Freezes objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log('abc'.indexOf('b'))` output?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "-1"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method removes elements from an array and optionally inserts new ones?",
+    "options": [
+      "slice()",
+      "splice()",
+      "cut()",
+      "replace()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Boolean(NaN))` return?",
+    "options": [
+      "true",
+      "false",
+      "NaN",
+      "undefined"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which keyword accesses the parent class constructor?",
+    "options": [
+      "base",
+      "prototype",
+      "super",
+      "parent"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log(Math.abs(-12))`?",
+    "options": [
+      "-12",
+      "12",
+      "0",
+      "NaN"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method tests whether at least one character matches a pattern?",
+    "options": [
+      "search()",
+      "match()",
+      "test()",
+      "exec()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log('5'.padStart(3,'0'))` return?",
+    "options": [
+      "500",
+      "055",
+      "005",
+      "0005"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which object method checks whether a property belongs directly to an object?",
+    "options": [
+      "hasOwnProperty()",
+      "includes()",
+      "belongsTo()",
+      "contains()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Array.from({length:3}, (_,i)=>i))` output?",
+    "options": [
+      "[0,1,2]",
+      "[1,2,3]",
+      "[3]",
+      "[]"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a primitive string value from a String object?",
+    "options": [
+      "toString()",
+      "valueOf()",
+      "primitive()",
+      "string()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(10 ?? 20)`?",
+    "options": [
+      "10",
+      "20",
+      "null",
+      "undefined"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a new string with matched text replaced?",
+    "options": [
+      "replace()",
+      "modify()",
+      "swap()",
+      "change()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Math.imul(2, 4))` return?",
+    "options": [
+      "6",
+      "8",
+      "24",
+      "NaN"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `Number.MAX_SAFE_INTEGER` is correct?",
+    "options": [
+      "Largest floating-point number",
+      "Largest integer accurately representable in JavaScript",
+      "Maximum array length",
+      "Highest value of BigInt"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(['a','b','c'].reverse())` output?",
+    "options": [
+      "['c','b','a']",
+      "['a','b','c']",
+      "['c']",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method converts a string into an array using a separator?",
+    "options": [
+      "join()",
+      "split()",
+      "slice()",
+      "divide()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Object.getPrototypeOf()` return?",
+    "options": [
+      "Object keys",
+      "Object prototype",
+      "Object values",
+      "Constructor name"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.sqrt(144))` output?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which method checks if a string ends with a specific substring?",
+    "options": [
+      "endsWith()",
+      "finish()",
+      "tail()",
+      "stopWith()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(!!0)` return?",
+    "options": [
+      "true",
+      "false",
+      "0",
+      "undefined"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which built-in object handles arbitrary precision integers?",
+    "options": [
+      "Number",
+      "Integer",
+      "BigInt",
+      "Decimal"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log([1,[2,[3]]].flat(2))` output?",
+    "options": [
+      "[1,2,[3]]",
+      "[1,2,3]",
+      "[[1,2,3]]",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns the first index where a substring appears?",
+    "options": [
+      "find()",
+      "search()",
+      "indexOf()",
+      "locate()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What is the output of `console.log(Math.cbrt(27))`?",
+    "options": [
+      "9",
+      "3",
+      "27",
+      "1"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns an array iterator for object keys?",
+    "options": [
+      "keys()",
+      "entries()",
+      "values()",
+      "iterator()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.clz32(1))`?",
+    "options": [
+      "31",
+      "32",
+      "1",
+      "0"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a shallow copy of a portion of an array into a new array object?",
+    "options": [
+      "copyWithin()",
+      "slice()",
+      "splice()",
+      "flat()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Reflect.has(obj, key)` do?",
+    "options": [
+      "Deletes a property",
+      "Checks if a property exists",
+      "Copies an object",
+      "Locks an object"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Number.isFinite(Infinity))` return?",
+    "options": [
+      "true",
+      "false",
+      "NaN",
+      "undefined"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `copyWithin()` is correct?",
+    "options": [
+      "Creates a new array",
+      "Copies part of an array within the same array",
+      "Converts arrays to objects",
+      "Removes duplicates"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.fround(1.337))` return?",
+    "options": [
+      "Exactly 1.337",
+      "Nearest 32-bit float approximation",
+      "NaN",
+      "1"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns the primitive value of a Date object?",
+    "options": [
+      "toJSON()",
+      "valueOf()",
+      "getTime()",
+      "toISOString()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Object.isExtensible({}))` output?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method creates a new array from array-like or iterable objects?",
+    "options": [
+      "Array.from()",
+      "Array.make()",
+      "Array.create()",
+      "Array.new()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log('javascript'.substring(4,10))` return?",
+    "options": [
+      "script",
+      "cript",
+      "scrip",
+      "java"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which statement about `Reflect.ownKeys()` is correct?",
+    "options": [
+      "Returns enumerable keys only",
+      "Returns all own property keys including symbols",
+      "Returns values only",
+      "Returns prototype keys"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.hypot(3,4))` output?",
+    "options": [
+      "12",
+      "25",
+      "5",
+      "7"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "Which method returns a locale-sensitive string representation of a number?",
+    "options": [
+      "toLocaleString()",
+      "toString()",
+      "format()",
+      "stringify()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Number.isSafeInteger(9007199254740991))` return?",
+    "options": [
+      "true",
+      "false",
+      "NaN",
+      "undefined"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns an iterator over string Unicode code points?",
+    "options": [
+      "entries()",
+      "values()",
+      "Symbol.iterator",
+      "charCodeAt()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.log2(32))`?",
+    "options": [
+      "4",
+      "5",
+      "32",
+      "2"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method determines whether all elements in a typed array satisfy a condition?",
+    "options": [
+      "some()",
+      "every()",
+      "check()",
+      "verify()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Object.getOwnPropertyNames()` return?",
+    "options": [
+      "Only enumerable property names",
+      "All own string property names",
+      "Only symbol properties",
+      "Prototype chain properties"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Number.parseFloat('3.14e2'))` output?",
+    "options": [
+      "3.14",
+      "314",
+      "NaN",
+      "3"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `structuredClone()` is correct?",
+    "options": [
+      "Creates a deep clone of supported values",
+      "Performs shallow copy",
+      "Converts to JSON",
+      "Only clones arrays"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Math.expm1(1))` approximately return?",
+    "options": [
+      "1",
+      "1.718",
+      "2.718",
+      "0.718"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns a new typed array view over the same ArrayBuffer?",
+    "options": [
+      "subarray()",
+      "slice()",
+      "clone()",
+      "copy()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Object.isSealed({}))` return?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method retrieves the descriptor of an object's own property?",
+    "options": [
+      "Object.getOwnPropertyDescriptor()",
+      "Object.describe()",
+      "Object.propertyInfo()",
+      "Object.getDescriptor()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Math.log10(1000))` output?",
+    "options": [
+      "2",
+      "3",
+      "10",
+      "100"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which object provides static methods for interceptable JavaScript operations?",
+    "options": [
+      "Proxy",
+      "Reflect",
+      "Handler",
+      "Symbol"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('42'.padEnd(5,'0'))` return?",
+    "options": [
+      "42000",
+      "00042",
+      "420",
+      "42"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns the number of milliseconds between a date and January 1, 1970 UTC?",
+    "options": [
+      "getMilliseconds()",
+      "getTime()",
+      "value()",
+      "timestamp()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.trunc(-8.9))` output?",
+    "options": [
+      "-9",
+      "-8",
+      "8",
+      "0"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which static method converts key-value pairs into an object?",
+    "options": [
+      "Object.entries()",
+      "Object.assign()",
+      "Object.fromEntries()",
+      "Object.keys()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.log1p(Math.E - 1))`?",
+    "options": [
+      "0",
+      "1",
+      "2.718",
+      "NaN"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns a new array with elements sorted according to a compare function without mutating the original array?",
+    "options": [
+      "sort()",
+      "toSorted()",
+      "orderBy()",
+      "sorted()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What does `Object.getOwnPropertySymbols()` return?",
+    "options": [
+      "All object keys",
+      "Only symbol properties of an object",
+      "Enumerable string keys",
+      "Prototype symbols"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Number.parseInt('0xF'))` output?",
+    "options": [
+      "0",
+      "15",
+      "NaN",
+      "16"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `ArrayBuffer` is correct?",
+    "options": [
+      "Stores raw binary data",
+      "Stores JSON data",
+      "Only supports strings",
+      "Cannot be shared"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Math.sinh(0))` return?",
+    "options": [
+      "1",
+      "0",
+      "Infinity",
+      "NaN"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a new array with elements copied from a specified range within the same array?",
+    "options": [
+      "copyWithin()",
+      "slice()",
+      "fill()",
+      "subarray()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Object.isFrozen(Object.freeze({})))` output?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns an array containing enumerable symbol properties of an object?",
+    "options": [
+      "Object.symbols()",
+      "Object.keys()",
+      "Object.getOwnPropertySymbols()",
+      "Reflect.keys()"
+    ],
+    "ans": 2
+  },
+  {
+    "qst": "What will `console.log(Math.tanh(0))` output?",
+    "options": [
+      "1",
+      "0",
+      "-1",
+      "NaN"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which object enables custom behavior for fundamental operations like property access?",
+    "options": [
+      "Reflect",
+      "Proxy",
+      "WeakMap",
+      "Map"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('abc'.codePointAt(1))` return?",
+    "options": [
+      "97",
+      "98",
+      "99",
+      "100"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method creates a locale-aware date string?",
+    "options": [
+      "toLocaleDateString()",
+      "toDateString()",
+      "formatDate()",
+      "dateString()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Number.EPSILON > 0)` output?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "NaN"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which static array method checks whether a value is an array?",
+    "options": [
+      "Array.check()",
+      "Array.isArray()",
+      "Array.verify()",
+      "Array.test()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will be the output of `console.log(Math.acosh(1))`?",
+    "options": [
+      "0",
+      "1",
+      "Infinity",
+      "NaN"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which array method returns a new array with elements removed based on a callback without modifying the original array?",
+    "options": [
+      "filter()",
+      "splice()",
+      "remove()",
+      "delete()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What does `Object.hasOwn()` check?",
+    "options": [
+      "Whether an object inherits a property",
+      "Whether an object directly owns a property",
+      "Whether a property is enumerable",
+      "Whether an object is sealed"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Number.parseInt('1010', 2))` output?",
+    "options": [
+      "8",
+      "10",
+      "1010",
+      "2"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which statement about `Uint8Array` is correct?",
+    "options": [
+      "Stores 8-bit unsigned integers",
+      "Stores UTF-8 strings",
+      "Stores floating point values",
+      "Stores objects"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Math.asinh(0))` return?",
+    "options": [
+      "0",
+      "1",
+      "Infinity",
+      "NaN"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method returns a new array with a value inserted at a specified index without mutating the original?",
+    "options": [
+      "with()",
+      "toSpliced()",
+      "splice()",
+      "insert()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Object.is({}, {}))` output?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns all enumerable own property values of an object?",
+    "options": [
+      "Object.keys()",
+      "Object.values()",
+      "Object.entries()",
+      "Object.props()"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log(Math.atanh(0))` output?",
+    "options": [
+      "1",
+      "0",
+      "-1",
+      "Infinity"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which built-in structure preserves insertion order and stores unique values only?",
+    "options": [
+      "Map",
+      "Set",
+      "WeakMap",
+      "Object"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "What will `console.log('JavaScript'.includes('Script'))` return?",
+    "options": [
+      "true",
+      "false",
+      "undefined",
+      "Error"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "Which method creates a new string by repeating the original string a specified number of times?",
+    "options": [
+      "repeat()",
+      "duplicate()",
+      "multiply()",
+      "clone()"
+    ],
+    "ans": 0
+  },
+  {
+    "qst": "What will `console.log(Number.isFinite('100'))` output?",
+    "options": [
+      "true",
+      "false",
+      "NaN",
+      "undefined"
+    ],
+    "ans": 1
+  },
+  {
+    "qst": "Which method returns a new array with one level of nested arrays concatenated?",
+    "options": [
+      "flat()",
+      "concat()",
+      "flatMap()",
+      "reduce()"
+    ],
+    "ans": 2
+  }
+]
